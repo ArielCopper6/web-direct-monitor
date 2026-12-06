@@ -8,8 +8,6 @@
 {"date": "2026-12-06", "domain": "japantimes.co.jp", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["761479, RESELLER", "764260, DIRECT", "766197, RESELLER"]}
 {"date": "2026-12-06", "domain": "cari.com.my", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["900204, DIRECT", "23173019831, DIRECT"]}
 {"date": "2026-12-06", "domain": "orientaldaily.com.my", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["766197, RESELLER", "766156, RESELLER", "800501, RESELLER", "900224, DIRECT", "900233, DIRECT"]}
-{"date": "2026-12-06", "domain": "entertainment-focus.com", "from": "unreachable", "to": "no_ads_txt", "was_validated": true, "detail": "the site sent back a web page instead of an ads.txt file", "found": []}
 {"date": "2026-12-06", "domain": "zeebiz.com", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["764117, RESELLER", "23096300634, DIRECT", "23033711203, RESELLER", "766168, DIRECT", "764227, RESELLER", "764120, RESELLER"]}
 {"date": "2026-12-06", "domain": "github.io", "from": "no_ads_txt", "to": "unreachable", "was_validated": false, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
-{"date": "2026-12-06", "domain": "entertainment-focus.com", "from": "no_ads_txt", "to": "unreachable", "was_validated": false, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
 {"date": "2026-12-06", "domain": "24h.com.vn", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "URLError: timed out", "found": []}
