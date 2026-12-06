@@ -1,0 +1,86 @@
+name: Web DIRECT check
+
+on:
+  schedule:
+    - cron: "20 0 * * *"   # 00:20 UTC (02:20 Israel time in winter, 03:20 in summer)
+  workflow_dispatch:       # "Run workflow" button = check now
+  issues:
+    types: [opened]        # "Add web domain: x" / "Remove web domain: x" requests from the page
+
+permissions:
+  actions: read
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: >-
+      github.event_name != 'issues' ||
+      startsWith(github.event.issue.title, 'Add web domain:') ||
+      startsWith(github.event.issue.title, 'Remove web domain:')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Add or remove a website
+        if: github.event_name == 'issues'
+        env:
+          TITLE: ${{ github.event.issue.title }}
+          WHO: ${{ github.event.issue.author_association }}
+          ISSUE: ${{ github.event.issue.number }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ "$WHO" != OWNER && "$WHO" != MEMBER && "$WHO" != COLLABORATOR ]]; then
+            gh issue close "$ISSUE" --reason "not planned" --comment "Only people added to this project can change the list."
+            exit 0
+          fi
+          ACTION="${TITLE%%:*}"
+          SITE="${TITLE#*:}"
+          if [[ "$ACTION" == Add* ]]; then FLAG=--add; else FLAG=--remove; fi
+          if OUT=$(python web_direct.py "$FLAG" "$SITE" 2>&1); then
+            gh issue close "$ISSUE" --comment "✅ $OUT"
+          else
+            gh issue close "$ISSUE" --reason "not planned" --comment "❌ $OUT"
+          fi
+
+      - name: Nightly check
+        if: github.event_name != 'issues'
+        run: |
+          # the nightly check is filed under the UTC day that just ended
+          if [[ "${{ github.event_name }}" == schedule ]]; then DAY=$(date -u -d yesterday +%F); else DAY=$(date -u +%F); fi
+          python web_direct.py --date "$DAY"
+
+      - name: Save results
+        run: |
+          git config user.name "web-direct-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web_direct_domains.txt web_direct_state.json web_direct_runs.jsonl
+          [[ -f web_direct_changes.jsonl ]] && git add web_direct_changes.jsonl
+          git diff --cached --quiet || git commit -m "Web DIRECT results $(date -u +%F)"
+          git push
+
+      - name: Build web page
+        run: |
+          mkdir -p site
+          python web_direct.py --page-only --page-out site/index.html
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - name: Give GitHub a moment to register the upload
+        run: sleep 30
+      - id: deploy
+        uses: actions/deploy-pages@v5

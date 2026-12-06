@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web DIRECT Validated</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96.86 96.86'%3E%3Cpath fill='%237864e6' d='m96.86,48.43c0,41.17-7.26,48.43-48.43,48.43C7.26,96.86,0,89.6,0,48.43,0,7.26,7.26,0,48.43,0c41.17,0,48.43,7.26,48.43,48.43'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap">
+<style>
+/* Copper6 brand: #1E1E1E ink, #3C50D2 blue, #7864E6 purple, #F0F0F0 light, white; Lexend */
+:root {
+  color-scheme: light;
+  --bg: #F0F0F0;
+  --surface-1: #FFFFFF;
+  --border: #DCDCE3;
+  --grid: #E6E6EC;
+  --text-primary: #1E1E1E;
+  --text-secondary: #4E4E5A;
+  --text-muted: #6E6E7A;
+  --series-1: #7864E6;  /* new */
+  --series-2: #E0663A;  /* removed */
+  --series-3: #3C50D2;  /* changed */
+  --critical: #C8372D;
+  --good: #1D7A4C;
+  --accent: #3C50D2;
+  --accent-text: #FFFFFF;
+  --accent-soft: #E7EAFA;
+  --group-bg: #EBEBF0;
+  --font: "Lexend", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #1E1E1E; --surface-1: #29292E; --border: #3B3B43; --grid: #33333A;
+    --text-primary: #F0F0F0; --text-secondary: #C4C4CE; --text-muted: #A9A9B5;
+    --series-1: #9483F0; --series-2: #E57A50; --series-3: #6E80EE;
+    --critical: #EE7A70; --good: #5CC98E; --accent: #6E80EE; --accent-text: #FFFFFF;
+    --accent-soft: #272D4A; --group-bg: #232327;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1E1E1E; --surface-1: #29292E; --border: #3B3B43; --grid: #33333A;
+  --text-primary: #F0F0F0; --text-secondary: #C4C4CE; --text-muted: #A9A9B5;
+  --series-1: #9483F0; --series-2: #E57A50; --series-3: #6E80EE;
+  --critical: #EE7A70; --good: #5CC98E; --accent: #6E80EE; --accent-text: #FFFFFF;
+  --accent-soft: #272D4A; --group-bg: #232327;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0; background: var(--bg); color: var(--text-primary);
+  font: 14px/1.45 var(--font);
+}
+main { max-width: 1180px; margin: 0 auto; padding: 24px 16px 48px; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+h1 { font-size: 22px; font-weight: 600; margin: 0; }
+.brand { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; min-width: 0; }
+.c6-logo { height: 26px; width: auto; color: var(--text-primary); display: block; flex: none; }
+.brandsep { width: 1px; height: 24px; background: var(--border); }
+.c6-hublink { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface-1); color: var(--text-primary); text-decoration: none; font-size: 12px; font-weight: 500; white-space: nowrap; }
+.c6-hublink:hover { border-color: var(--text-muted); }
+.c6-hublink:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+h2 { font-size: 15px; margin: 0 0 4px; }
+.muted { color: var(--text-muted); }
+.sub { color: var(--text-secondary); font-size: 13px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+.card-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 10px; margin-bottom: 12px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+.tile .label { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text-secondary); }
+.tile .value { font-size: 30px; font-weight: 650; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.tile .note { font-size: 12px; color: var(--text-muted); }
+.swatch { width: 10px; height: 10px; border-radius: 3px; display: inline-block; flex: none; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: var(--text-secondary); font-weight: 600; white-space: nowrap; position: sticky; top: 0; background: var(--surface-1); z-index: 1; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr.clickable { cursor: pointer; }
+tr.clickable:hover td { background: var(--accent-soft); }
+tr.selected td { background: var(--accent-soft); }
+tr.group td { background: var(--group-bg); font-weight: 600; }
+.alerts { border-left: 4px solid var(--critical); }
+.alerts.quiet { border-left-color: var(--good); }
+.alerts h2 { display: flex; align-items: center; gap: 8px; }
+.alert-icon { display: inline-flex; width: 20px; height: 20px; border-radius: 50%; align-items: center; justify-content: center;
+  background: var(--critical); color: #fff; font-size: 13px; font-weight: 700; flex: none; }
+.alerts.quiet .alert-icon { background: var(--good); }
+tr.alert-row td { background: color-mix(in srgb, var(--critical) 9%, transparent); }
+.alert-tag { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 4px; font-size: 11px; font-weight: 600;
+  color: var(--critical); border: 1px solid var(--critical); white-space: nowrap; }
+tr.group .counts { font-weight: 400; color: var(--text-secondary); margin-left: 10px; }
+.badge { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.err { color: var(--critical); font-weight: 600; }
+.ok { color: var(--good); font-weight: 600; }
+select, input, button {
+  font: inherit; font-size: 13px; color: var(--text-primary); background: var(--surface-1);
+  border: 1px solid var(--border); border-radius: 7px; padding: 6px 10px; min-height: 34px;
+}
+button { cursor: pointer; white-space: nowrap; }
+button:hover:not(:disabled) { background: var(--accent-soft); }
+button:disabled { opacity: .55; cursor: default; }
+button.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); font-weight: 600; }
+button.primary:hover:not(:disabled) { filter: brightness(1.08); background: var(--accent); }
+button.link { border: none; background: none; color: var(--text-muted); padding: 4px 6px; min-height: 0; }
+button.link:hover { color: var(--critical); background: none; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border-radius: 999px; padding: 5px 12px; min-height: 30px; display: inline-flex; align-items: center; gap: 6px; }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+.chip[aria-pressed="true"] .swatch { outline: 1.5px solid var(--accent-text); }
+.chip .n { font-variant-numeric: tabular-nums; opacity: .8; }
+.timebar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.timebar .dates { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.addform { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.addform input { flex: 1 1 240px; max-width: 360px; }
+.msg { font-size: 13px; min-height: 18px; margin: -4px 0 10px; }
+.notice { background: var(--accent-soft); border-radius: 8px; padding: 10px 12px; font-size: 13px; margin-bottom: 16px; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--text-secondary); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+#chart { position: relative; }
+#chart svg { display: block; width: 100%; height: 240px; }
+#chart text { fill: var(--text-muted); font-size: 11px; }
+.tooltip {
+  position: absolute; pointer-events: none; background: var(--surface-1); border: 1px solid var(--border);
+  border-radius: 8px; padding: 8px 10px; font-size: 12px; box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  white-space: nowrap; display: none; z-index: 2;
+}
+.tooltip .r { display: flex; align-items: center; gap: 6px; }
+.tooltip .r b { margin-left: auto; padding-left: 12px; font-variant-numeric: tabular-nums; }
+.scroll { max-height: 620px; overflow: auto; }
+.empty { padding: 24px; text-align: center; color: var(--text-muted); }
+.filters2 { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 12px; align-items: center; }
+.filters2 input[type=search] { flex: 1 1 220px; max-width: 320px; }
+.filters2 .spacer { flex: 1; }
+.label-sm { font-size: 12px; color: var(--text-secondary); margin-right: 2px; }
+dialog { border: 1px solid var(--border); border-radius: 12px; background: var(--surface-1); color: var(--text-primary);
+  padding: 20px; width: min(520px, calc(100vw - 32px)); }
+dialog::backdrop { background: rgba(0,0,0,.35); }
+dialog h2 { margin: 0 0 8px; }
+dialog ol { padding-left: 20px; font-size: 14px; line-height: 1.6; }
+dialog input { width: 100%; box-sizing: border-box; margin: 4px 0 8px; }
+dialog .row { justify-content: flex-end; gap: 8px; }
+#forget-key { font-size: 12px; }
+@media (max-width: 600px) { .tile .value { font-size: 24px; } }
+code { font-size: 12px; background: var(--accent-soft); padding: 1px 4px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="brand"><svg class="c6-logo" role="img" aria-label="Copper6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 316.63 58.43"><g><path fill="currentColor" d="m19.08,46.95c-3.68,0-6.96-.84-9.82-2.52-2.87-1.68-5.13-3.97-6.78-6.89-1.65-2.91-2.48-6.21-2.48-9.89s.83-7.05,2.48-9.96c1.65-2.91,3.92-5.21,6.78-6.89,2.87-1.68,6.14-2.52,9.82-2.52,3.31,0,6.36.57,9.16,1.71,2.8,1.14,5.01,2.74,6.64,4.79l-6.43,7.69c-.93-1.12-2.11-2.05-3.53-2.8-1.42-.74-3.02-1.12-4.79-1.12-2.52,0-4.57.85-6.15,2.55-1.59,1.7-2.38,3.86-2.38,6.46s.79,4.72,2.38,6.47c1.58,1.75,3.63,2.62,6.15,2.62,1.77,0,3.34-.34,4.72-1.01,1.37-.67,2.58-1.62,3.6-2.83l6.36,7.76c-1.63,1.96-3.86,3.51-6.68,4.65-2.82,1.14-5.84,1.71-9.05,1.71Z"/><path fill="currentColor" d="m58.51,46.95c-3.87,0-7.33-.84-10.38-2.52-3.05-1.68-5.46-3.96-7.24-6.85-1.77-2.89-2.66-6.2-2.66-9.93s.88-7.05,2.66-9.96c1.77-2.91,4.18-5.21,7.24-6.89,3.05-1.68,6.51-2.52,10.38-2.52s7.33.84,10.38,2.52c3.05,1.68,5.45,3.97,7.2,6.89,1.75,2.91,2.62,6.23,2.62,9.96s-.87,7.04-2.62,9.93c-1.75,2.89-4.15,5.17-7.2,6.85-3.05,1.68-6.51,2.52-10.38,2.52Zm0-10.14c2.38,0,4.33-.86,5.87-2.59,1.54-1.72,2.31-3.91,2.31-6.57s-.77-4.93-2.31-6.68c-1.54-1.75-3.49-2.62-5.87-2.62s-4.35.87-5.91,2.62c-1.56,1.75-2.34,3.97-2.34,6.68s.78,4.85,2.34,6.57c1.56,1.72,3.53,2.59,5.91,2.59Z"/><path fill="currentColor" d="m97.86,52.49v-9.81c1.3,1.26,2.89,2.27,4.75,3.04,1.86.77,3.84,1.15,5.94,1.15,3.17,0,6-.83,8.49-2.48,2.49-1.65,4.45-3.94,5.87-6.85,1.42-2.91,2.13-6.21,2.13-9.89s-.71-7.12-2.13-10.03c-1.42-2.91-3.36-5.18-5.8-6.82-2.45-1.63-5.25-2.45-8.42-2.45-2.33,0-4.5.42-6.5,1.26-2,.84-3.61,1.93-4.82,3.29l-.21-3.84h-11.18v43.43h11.88Zm1.82-31.69c1.44-1.68,3.4-2.52,5.87-2.52s4.35.84,5.77,2.52c1.42,1.68,2.13,3.96,2.13,6.85s-.72,5.1-2.17,6.78c-1.44,1.68-3.36,2.52-5.73,2.52s-4.43-.84-5.87-2.52c-1.45-1.68-2.17-3.94-2.17-6.78s.72-5.17,2.17-6.85Z"/><path fill="currentColor" d="m144.2,52.49v-9.81c1.3,1.26,2.89,2.27,4.75,3.04,1.86.77,3.84,1.15,5.94,1.15,3.17,0,6-.83,8.49-2.48,2.49-1.65,4.45-3.94,5.87-6.85,1.42-2.91,2.13-6.21,2.13-9.89s-.71-7.12-2.13-10.03c-1.42-2.91-3.36-5.18-5.8-6.82-2.45-1.63-5.25-2.45-8.42-2.45-2.33,0-4.5.42-6.5,1.26-2,.84-3.61,1.93-4.82,3.29l-.21-3.84h-11.18v43.43h11.88Zm1.82-31.69c1.44-1.68,3.4-2.52,5.87-2.52s4.35.84,5.77,2.52c1.42,1.68,2.13,3.96,2.13,6.85s-.72,5.1-2.17,6.78c-1.44,1.68-3.36,2.52-5.73,2.52s-4.43-.84-5.87-2.52c-1.45-1.68-2.17-3.94-2.17-6.78s.72-5.17,2.17-6.85Z"/><path fill="currentColor" d="m196.42,46.95c-4.15,0-7.75-.83-10.8-2.48-3.05-1.65-5.42-3.92-7.1-6.81-1.68-2.89-2.52-6.17-2.52-9.86s.82-7.19,2.45-10.1c1.63-2.91,3.87-5.21,6.71-6.89,2.84-1.68,6.08-2.52,9.72-2.52s6.59.82,9.3,2.45c2.7,1.63,4.8,3.87,6.29,6.71,1.49,2.84,2.21,6.08,2.17,9.72l-.07,3.01h-25.09c.6,2,1.78,3.59,3.53,4.75,1.75,1.17,4,1.75,6.75,1.75,1.54,0,2.9-.22,4.09-.66,1.19-.44,2.46-1.2,3.81-2.27l5.52,7.83c-2.33,1.91-4.73,3.29-7.2,4.12-2.47.84-4.99,1.26-7.55,1.26Zm-1.33-28.87c-4.24,0-6.83,1.91-7.76,5.73h14.4v-.07c-.09-1.63-.76-2.98-1.99-4.05-1.24-1.07-2.79-1.61-4.65-1.61Z"/><path fill="currentColor" d="m219.63,46.25V9.06s11.18,0,11.18,0l.21,5.52c1.26-1.86,2.85-3.38,4.79-4.54,1.93-1.16,4-1.75,6.19-1.75.79,0,1.56.07,2.31.21l2.05.39-3.24,13.17c-.51-.28-1.21-.55-2.1-.8-.89-.26-1.84-.39-2.87-.39-1.96,0-3.55.65-4.79,1.96-1.24,1.3-1.85,3.01-1.85,5.1v18.31h-11.88Z"/><path fill="#7864E6" d="m316.63,29.21c0,24.83-4.38,29.21-29.21,29.21-24.83,0-29.21-4.38-29.21-29.21,0-24.83,4.38-29.21,29.21-29.21s29.21,4.38,29.21,29.21"/><path fill="#FFFFFF" d="m301.91,31.62c-.17-1.67-.68-3.22-1.51-4.65-1.07-1.85-2.49-3.33-4.29-4.46-1.8-1.12-3.77-1.67-5.9-1.67-1.06,0-2.23.25-3.51.74l7.88-12-.22-.52h-10.45l-5.48,9.16c-1.04,1.75-1.99,3.36-2.83,4.85-.85,1.49-1.52,3.04-2,4.64-.48,1.59-.72,3.4-.72,5.43,0,1.88.38,3.65,1.14,5.3s1.81,3.12,3.14,4.4c1.33,1.28,2.87,2.27,4.61,2.98s3.61,1.06,5.59,1.06c2.78,0,5.26-.61,7.46-1.81,2.2-1.2,3.96-2.85,5.23-4.96.93-1.55,1.52-3.23,1.77-5.06h-9.82c-.2.58-.55,1.07-1,1.51-.9.84-2.03,1.26-3.42,1.26s-2.52-.43-3.4-1.28c-.9-.85-1.33-1.94-1.33-3.26,0-1.25.43-2.29,1.33-3.17.88-.87,2.03-1.3,3.4-1.3s2.43.46,3.36,1.36c.45.45.8.93,1.01,1.43h9.93Z"/></g></svg><span class="brandsep" aria-hidden="true"></span><h1>Web DIRECT Validated</h1></div>
+      <div class="sub" id="subtitle">Loading…</div>
+    </div>
+    <div class="row">
+      <a class="c6-hublink" href="https://claude.ai/artifact/8bBiAu5pg4AFqokHMHssCU"><span aria-hidden="true">←</span> Ops Hub</a>
+      <a class="c6-hublink" href="https://arielcopper6.github.io/sellers-json-monitor/">Sellers.json Monitor</a>
+      <span class="sub" id="generated"></span>
+      <button id="forget-key" class="link" hidden title="Remove the GitHub key saved in this browser">Disconnect</button>
+    </div>
+  </header>
+
+  <dialog id="key-dialog">
+    <form method="dialog" id="key-form">
+      <h2>Connect your GitHub account (one time)</h2>
+      <div class="sub">So the page knows it's you, it needs a GitHub key. You do this once per browser.</div>
+      <ol>
+        <li><a id="key-link" target="_blank" rel="noopener">Open this GitHub page</a> (sign in if asked).</li>
+        <li>Pick an <b>Expiration</b> (for example 90 days), scroll down and click <b>Generate token</b>.</li>
+        <li>Copy the key (it starts with <code>ghp_</code>) and paste it here:</li>
+      </ol>
+      <input id="key-input" type="password" placeholder="ghp_…" autocomplete="off" aria-label="GitHub key">
+      <div class="msg" id="key-msg"></div>
+      <div class="sub" style="margin-bottom:12px">The key is saved only in this browser. Click “Disconnect” at the top to remove it.</div>
+      <div class="row"><button value="cancel" formnovalidate>Cancel</button><button class="primary" value="save">Connect</button></div>
+    </form>
+  </dialog>
+
+  <div class="notice" id="static-note" hidden>This is a read-only copy. Adding and removing websites works on the team page.</div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <h2>Validated websites</h2>
+        <div class="sub">The website's ads.txt has <code>copper6.com, &lt;ID&gt;, DIRECT</code> and that ID is in copper6.com/sellers.json. Checked every night; only websites that pass are shown.</div>
+      </div>
+      <button id="csv">Download CSV</button>
+    </div>
+    <form class="addform server-only" id="add-form" autocomplete="off">
+      <input id="add-input" placeholder="example.com or example.com 23111011252" aria-label="Website and optional Copper6 ID">
+      <button class="primary" type="submit" id="add-btn">Add website</button>
+      <button type="button" id="rm-btn">Remove website</button>
+    </form>
+    <div class="sub server-only" style="margin:-6px 0 10px">The ID is optional: without it, the Copper6 DIRECT ID is read from the website's ads.txt.</div>
+    <div class="msg server-only" id="add-msg"></div>
+    <div class="filters2">
+      <div class="chips" id="chips"></div>
+      <span class="spacer"></span>
+      <input type="search" id="q" placeholder="Search website, ID or seller" aria-label="Search">
+    </div>
+    <div class="table-wrap scroll"><table id="sites"></table></div>
+  </section>
+</main>
+
+<script>
+const DATA = /*__DATA__*/null;
+(function () {
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const good = s => s === "validated" || s === "validated_other";
+  const runs = DATA.runs || [];
+  const last = runs[runs.length - 1];
+  // validated now, or a site that blocked tonight's check but was validated the time before
+  const isShown = s => good(s.status) || (s.status === "unreachable" && good(s.last_known));
+  const sites = DATA.sites.filter(isShown);
+  const onList = DATA.sites.length;
+
+  $("subtitle").textContent = `${sites.length} of ${onList} websites on the list are validated` + (last ? ` · last check ${last.date} (UTC)` : "");
+  $("generated").textContent = "Updated " + DATA.generated.replace("T", " ").replace("+00:00", " UTC");
+
+  // ---------- tiles ----------
+  const nOther = sites.filter(s => s.status === "validated_other").length;
+  const nBlocked = sites.filter(s => s.status === "unreachable").length;
+  const newSites = runs.length > 1 ? sites.filter(s => s.since === last.date && s.added !== last.date).length : 0;
+  $("tiles").innerHTML = [
+    ["Validated websites", sites.length, "var(--good)", newSites ? `${newSites} newly validated in the last check` : ""],
+    ["With a different Copper6 ID", nOther, "var(--accent)", "DIRECT with another ID that's in our sellers.json"],
+    ["Couldn't check tonight", nBlocked, "var(--text-muted)", "site blocked us; shown from its last check"],
+  ].map(([l, v, c, n]) => `<div class="tile"><div class="label"><span class="swatch" style="background:${c}"></span>${l}</div><div class="value">${v}</div><div class="note">${esc(n)}</div></div>`).join("");
+
+  // ---------- table ----------
+  const state = { k: "", q: "" };
+  const CH = [["", "All", sites.length], ["validated", "Same ID as the list", sites.filter(s => s.status === "validated").length],
+              ["validated_other", "Different ID", nOther], ["unreachable", "Couldn't check tonight", nBlocked]];
+  function chips() {
+    $("chips").innerHTML = CH.filter(([k, , n]) => k === "" || n).map(([k, l, n]) =>
+      `<button class="chip" data-k="${k}" aria-pressed="${state.k === k}">${esc(l)} <span class="n">${n}</span></button>`).join("");
+  }
+  $("chips").addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; state.k = b.dataset.k; chips(); table(); });
+  $("q").addEventListener("input", e => { state.q = e.target.value.trim().toLowerCase(); table(); });
+
+  const directLine = s => (s.found || []).filter(f => s.seller && f.startsWith(s.seller.id + ",")).map(esc).join("<br>") || (s.found || []).filter(f => / DIRECT$/.test(f)).map(esc).join("<br>");
+  function visible() {
+    return sites.filter(s => (!state.k || s.status === state.k) && (!state.q ||
+      [s.domain, ...(s.ids || []), s.seller?.id, s.seller?.domain, s.seller?.name].join(" ").toLowerCase().includes(state.q)))
+      .sort((a, b) => a.domain.localeCompare(b.domain));
+  }
+  const canManage = !!DATA.repo;
+  function table() {
+    const rows = visible();
+    const head = `<tr><th>Website</th><th>Copper6 ID on the list</th><th>DIRECT line in ads.txt</th><th>sellers.json seller</th><th>Validated since</th><th>Last validated</th>${canManage ? "<th></th>" : ""}</tr>`;
+    $("sites").innerHTML = head + (rows.length ? rows.map(s => {
+      const note = s.status === "validated_other" ? `<div class="sub">different ID than the list</div>`
+                 : s.status === "unreachable" ? `<div class="sub">couldn't check tonight</div>` : "";
+      const sel = s.seller ? `${esc(s.seller.id)} · ${esc(s.seller.type)}<div class="sub">${esc(s.seller.domain)} · ${esc(s.seller.name)}</div>` : '<span class="muted">—</span>';
+      return `<tr><td><a href="https://${esc(s.domain)}/ads.txt" target="_blank" rel="noopener">${esc(s.domain)}</a>${note}</td>
+        <td>${(s.ids || []).map(esc).join("<br>")}</td><td>${directLine(s)}</td><td>${sel}</td>
+        <td>${esc(s.status === "unreachable" ? "" : s.since || "")}</td><td>${esc(s.last_validated || "")}</td>
+        ${canManage ? `<td><button class="link" data-rm="${esc(s.domain)}">Remove</button></td>` : ""}</tr>`;
+    }).join("") : `<tr><td colspan="7" class="empty">No websites match.</td></tr>`);
+  }
+  chips(); table();
+
+  $("csv").addEventListener("click", () => {
+    const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+    const lines = [["Website", "Copper6 ID on the list", "DIRECT line in ads.txt", "Seller ID", "Seller type", "Seller domain", "Seller name", "Note", "Validated since", "Last validated"].map(q).join(",")];
+    visible().forEach(s => lines.push([s.domain, (s.ids || []).join(" "), directLine(s).replace(/<br>/g, " | "),
+      s.seller?.id, s.seller?.type, s.seller?.domain, s.seller?.name,
+      s.status === "validated_other" ? "different ID than the list" : s.status === "unreachable" ? "couldn't check tonight" : "",
+      s.status === "unreachable" ? "" : s.since, s.last_validated].map(q).join(",")));
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" }));
+    a.download = `web-direct-validated-${new Date().toISOString().slice(0, 10)}.csv`; a.click();
+  });
+
+  // ---------- add / remove (through GitHub, same as the Sellers.json Monitor) ----------
+  const repo = DATA.repo;
+  document.querySelectorAll(".server-only").forEach(el => el.hidden = !repo);
+  $("static-note").hidden = !!repo;
+  const KEY = "sellers-json-github-key";   // same GitHub key as the Sellers.json Monitor page (same site)
+  const getKey = () => { try { return localStorage.getItem(KEY) || ""; } catch { return ""; } };
+  const setKey = v => { try { v ? localStorage.setItem(KEY, v) : localStorage.removeItem(KEY); } catch {} ; $("forget-key").hidden = !v; };
+  if (repo) $("forget-key").hidden = !getKey();
+  $("forget-key").addEventListener("click", () => { setKey(""); alert("Disconnected. The GitHub key was removed from this browser."); });
+
+  async function gh(method, path, body, key = getKey()) {
+    const r = await fetch("https://api.github.com" + path, {
+      method, body: body ? JSON.stringify(body) : undefined,
+      headers: { Authorization: "Bearer " + key, Accept: "application/vnd.github+json" },
+    });
+    if (r.status === 401) { setKey(""); throw new Error("Your GitHub key has expired or was deleted. Click the button again to connect a new one."); }
+    if (!r.ok) throw new Error((await r.json().catch(() => ({}))).message || `GitHub error ${r.status}`);
+    return r.status === 204 ? {} : r.json();
+  }
+  function connect() {
+    if (getKey()) return Promise.resolve(true);
+    const dlg = $("key-dialog"), input = $("key-input"), msg = $("key-msg");
+    $("key-link").href = "https://github.com/settings/tokens/new?scopes=repo&description=" + encodeURIComponent("sellers.json dashboard");
+    input.value = ""; msg.textContent = ""; msg.className = "msg";
+    dlg.showModal();
+    return new Promise(resolve => {
+      const onSubmit = async e => {
+        if (e.submitter && e.submitter.value === "cancel") return;
+        e.preventDefault();
+        const key = input.value.trim(); if (!key) return;
+        msg.className = "msg muted"; msg.textContent = "Checking the key…";
+        try {
+          const info = await gh("GET", `/repos/${repo}`, null, key);
+          if (!info.permissions || !info.permissions.push) {
+            msg.className = "msg err";
+            msg.textContent = "This key works, but your GitHub account isn't on the team yet. Ask the project owner to add you (Settings → Collaborators).";
+            return;
+          }
+          setKey(key); dlg.close("ok");
+        } catch { msg.className = "msg err"; msg.textContent = "That key didn't work. Copy it again and paste the whole thing."; }
+      };
+      $("key-form").addEventListener("submit", onSubmit);
+      dlg.addEventListener("close", () => { $("key-form").removeEventListener("submit", onSubmit); resolve(!!getKey()); }, { once: true });
+    });
+  }
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  async function reloadWhenUpdated() {
+    for (let i = 0; i < 60; i++) {
+      await sleep(10000);
+      try {
+        const html = await (await fetch(`./?t=${Date.now()}`, { cache: "no-store" })).text();
+        const m = html.match(/"generated":\s*"([^"]+)"/);
+        if (m && m[1] !== DATA.generated) return location.reload();
+      } catch {}
+    }
+  }
+  async function request(title, pending) {
+    const msg = $("add-msg");
+    if (!(await connect())) return;
+    msg.className = "msg muted"; msg.textContent = pending;
+    msg.scrollIntoView({ block: "center", behavior: "smooth" });
+    try {
+      const issue = await gh("POST", `/repos/${repo}/issues`, { title, body: "Requested from the Web DIRECT page." });
+      for (let i = 0; i < 60; i++) {
+        await sleep(8000);
+        const cur = await gh("GET", `/repos/${repo}/issues/${issue.number}`);
+        if (cur.state !== "closed") continue;
+        const comments = await gh("GET", `/repos/${repo}/issues/${issue.number}/comments`);
+        const text = (comments.length ? comments[comments.length - 1].body : "Done.").replace(/^[✅❌]\s*/u, "");
+        const ok = cur.state_reason !== "not_planned";
+        msg.className = ok ? "msg ok" : "msg err";
+        msg.textContent = ok ? text + " Updating the page…" : text;
+        if (ok) await reloadWhenUpdated();
+        return;
+      }
+      msg.textContent = "This is taking longer than usual. Refresh the page in a few minutes.";
+    } catch (err) { msg.className = "msg err"; msg.textContent = err.message; }
+  }
+  $("add-form").addEventListener("submit", async e => {
+    e.preventDefault();
+    const v = $("add-input").value.trim().replace(/\s+/g, " ");
+    if (!v) return;
+    const btn = $("add-btn"); btn.disabled = true; btn.textContent = "Adding…";
+    try { await request(`Add web domain: ${v}`, `Checking ${v.split(" ")[0]}/ads.txt and adding it… this takes about 2 minutes.`); }
+    finally { btn.disabled = false; btn.textContent = "Add website"; }
+  });
+  $("rm-btn").addEventListener("click", () => {
+    const d = $("add-input").value.trim().split(/\s+/)[0];
+    if (!d) { $("add-msg").className = "msg err"; $("add-msg").textContent = "Type the website to remove first."; return; }
+    if (!confirm(`Remove ${d} from the list?`)) return;
+    request(`Remove web domain: ${d}`, `Removing ${d}… this takes about 2 minutes.`);
+  });
+  $("sites").addEventListener("click", e => {
+    const b = e.target.closest("[data-rm]"); if (!b) return;
+    const d = b.dataset.rm;
+    if (!confirm(`Remove ${d} from the list?`)) return;
+    request(`Remove web domain: ${d}`, `Removing ${d}… this takes about 2 minutes.`);
+  });
+})();
+</script>
+</body>
+</html>
