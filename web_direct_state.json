@@ -25,7 +25,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22844144527",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -55,7 +55,7 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -82,7 +82,7 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23030484813",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -104,7 +104,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -114,29 +114,15 @@
   "ids": [
    "22891905226"
   ],
-  "found": [
-   "23173019831, DIRECT",
-   "22891905226, DIRECT",
-   "766197, RESELLER",
-   "766174, RESELLER",
-   "766102, RESELLER",
-   "23033711203, RESELLER",
-   "23096300634, DIRECT",
-   "22785811991, DIRECT"
-  ],
-  "seller": {
-   "id": "22891905226",
-   "type": "PUBLISHER",
-   "domain": "kamigame.jp",
-   "name": "kamigame.jp"
-  },
-  "detail": "",
-  "status": "validated",
-  "matched": "22891905226",
-  "checked": "2026-12-06T20:37+00:00",
+  "found": [],
+  "seller": null,
+  "detail": "URLError: timed out",
+  "status": "unreachable",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
-  "added": "2026-12-06"
+  "added": "2026-12-06",
+  "last_known": "validated"
  },
  "365scores.com": {
   "domain": "365scores.com",
@@ -155,7 +141,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -179,7 +165,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -206,7 +192,7 @@
   "detail": "DIRECT with 23096300634 (BOTH · vidverto.com) instead of 22987896234",
   "status": "validated_other",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -228,7 +214,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -253,7 +239,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22866439000",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -281,7 +267,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -307,7 +293,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -334,7 +320,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -353,7 +339,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -375,7 +361,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900200",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -402,7 +388,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -428,7 +414,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -450,7 +436,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900201",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -475,7 +461,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766231",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -499,7 +485,7 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -523,7 +509,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23092953156",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -537,7 +523,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -560,7 +546,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -583,7 +569,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -605,7 +591,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -629,7 +615,7 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -653,7 +639,7 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -675,7 +661,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -700,7 +686,7 @@
   "detail": "DIRECT with 900216 (INTERMEDIARY · landocspe.com) instead of 23030484813",
   "status": "validated_other",
   "matched": "900216",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -719,7 +705,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -740,7 +726,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -767,7 +753,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764215",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -790,7 +776,7 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -814,7 +800,7 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -839,7 +825,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764130",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -861,7 +847,7 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of decide2025",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -889,7 +875,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23111021923",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -917,7 +903,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23111021923",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -944,7 +930,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766165",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -966,7 +952,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -988,7 +974,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1010,7 +996,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1034,7 +1020,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900202",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1061,7 +1047,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -1087,7 +1073,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1109,7 +1095,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1132,7 +1118,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -1163,7 +1149,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764122",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1185,7 +1171,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1207,7 +1193,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1229,7 +1215,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1251,7 +1237,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1273,7 +1259,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1295,7 +1281,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1317,7 +1303,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1341,7 +1327,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1363,7 +1349,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1385,7 +1371,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1417,7 +1403,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1440,7 +1426,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1468,7 +1454,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23111021923",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1490,7 +1476,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1512,7 +1498,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1534,7 +1520,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1564,7 +1550,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -1587,7 +1573,7 @@
   "detail": "",
   "status": "validated",
   "matched": "800950",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1609,7 +1595,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1631,7 +1617,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -1653,7 +1639,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1672,7 +1658,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -1694,7 +1680,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1716,7 +1702,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1738,7 +1724,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1760,7 +1746,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1782,7 +1768,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1801,7 +1787,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -1836,7 +1822,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1858,7 +1844,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1880,7 +1866,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1904,7 +1890,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1929,7 +1915,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23102881096",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1951,7 +1937,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -1974,7 +1960,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766231",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -1996,7 +1982,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2018,7 +2004,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2040,7 +2026,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2063,7 +2049,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2085,7 +2071,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2110,7 +2096,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2135,7 +2121,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2158,7 +2144,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23092953156",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2180,7 +2166,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2207,7 +2193,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2231,7 +2217,7 @@
   "detail": "DIRECT with 22785811991 (BOTH · besoccer.com) instead of 22844144527",
   "status": "validated_other",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2254,7 +2240,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2276,7 +2262,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2302,7 +2288,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2324,7 +2310,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2359,7 +2345,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2382,7 +2368,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900204",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2404,7 +2390,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2426,7 +2412,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2453,7 +2439,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766165",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2474,7 +2460,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2497,7 +2483,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2522,7 +2508,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2536,7 +2522,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -2565,7 +2551,7 @@
   "detail": "",
   "status": "validated",
   "matched": "10656025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2587,7 +2573,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2608,7 +2594,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2639,7 +2625,7 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2665,7 +2651,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2692,7 +2678,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2713,7 +2699,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2735,7 +2721,7 @@
   },
   "detail": "DIRECT with 306, which is not in copper6.com/sellers.json",
   "status": "id_changed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2762,7 +2748,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2784,7 +2770,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2806,7 +2792,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2830,7 +2816,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2855,7 +2841,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2882,7 +2868,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2905,7 +2891,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23092953156",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2931,7 +2917,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764130",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2955,7 +2941,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -2979,7 +2965,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900251",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3001,7 +2987,7 @@
   "detail": "",
   "status": "validated",
   "matched": "800904",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3024,7 +3010,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3048,7 +3034,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900207",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3075,7 +3061,7 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3102,7 +3088,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766165",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3129,7 +3115,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -3157,7 +3143,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -3189,7 +3175,7 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3211,7 +3197,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3237,7 +3223,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23286571436",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3262,7 +3248,7 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3287,7 +3273,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764146",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3310,7 +3296,7 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3332,7 +3318,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3354,7 +3340,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3376,7 +3362,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -3399,7 +3385,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3421,7 +3407,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3443,7 +3429,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3477,7 +3463,7 @@
   "detail": "",
   "status": "validated",
   "matched": "10656025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3500,7 +3486,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766230",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3522,7 +3508,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3544,7 +3530,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3567,7 +3553,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3594,7 +3580,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -3625,7 +3611,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3647,7 +3633,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3669,7 +3655,7 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3683,7 +3669,7 @@
   "seller": null,
   "detail": "HTTP 520",
   "status": "unreachable",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -3713,7 +3699,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3735,7 +3721,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3762,7 +3748,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3785,7 +3771,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3809,7 +3795,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3831,7 +3817,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3855,7 +3841,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23107559237",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3879,7 +3865,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23107559237",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3912,7 +3898,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3934,7 +3920,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -3956,7 +3942,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -3986,7 +3972,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4011,7 +3997,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4035,7 +4021,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22679360301",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4057,7 +4043,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4085,7 +4071,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -4112,7 +4098,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -4137,7 +4123,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900244",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4159,7 +4145,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4183,7 +4169,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900244",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4205,7 +4191,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -4231,7 +4217,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22844144527",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4262,7 +4248,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4286,7 +4272,7 @@
   "detail": "DIRECT with 23111011252 (BOTH · athina360.gr) instead of 22785811991",
   "status": "validated_other",
   "matched": "23111011252",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4309,7 +4295,7 @@
   "detail": "",
   "status": "validated",
   "matched": "800904",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4335,7 +4321,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4358,7 +4344,7 @@
   "detail": "",
   "status": "validated",
   "matched": "10656025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4380,7 +4366,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -4404,7 +4390,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4429,7 +4415,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23329328660",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4456,7 +4442,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4468,12 +4454,13 @@
   ],
   "found": [],
   "seller": null,
-  "detail": "the site sent back a web page instead of an ads.txt file",
-  "status": "no_ads_txt",
-  "checked": "2026-12-06T20:37+00:00",
+  "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt",
+  "status": "unreachable",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
-  "added": "2026-12-06"
+  "added": "2026-12-06",
+  "last_known": "no_ads_txt"
  },
  "esladvice.com": {
   "domain": "esladvice.com",
@@ -4496,7 +4483,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4522,7 +4509,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4545,7 +4532,7 @@
   "detail": "",
   "status": "validated",
   "matched": "800904",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4569,7 +4556,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900251",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4598,7 +4585,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900226",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4620,7 +4607,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4642,7 +4629,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900213",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4666,7 +4653,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4696,7 +4683,7 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4728,7 +4715,7 @@
   "detail": "DIRECT with 22785811991 (BOTH · besoccer.com) instead of 23173019831",
   "status": "validated_other",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4750,7 +4737,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4773,7 +4760,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22661543741",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4803,7 +4790,7 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4833,7 +4820,7 @@
   "detail": "DIRECT with 23096300634 (BOTH · vidverto.com) instead of 23286571436",
   "status": "validated_other",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4855,7 +4842,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4890,7 +4877,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4921,7 +4908,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4943,7 +4930,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4967,7 +4954,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -4981,7 +4968,7 @@
   "seller": null,
   "detail": "HTTP 429",
   "status": "unreachable",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -5008,7 +4995,7 @@
   "detail": "DIRECT with 23096300634 (BOTH · vidverto.com) instead of 21789626543",
   "status": "validated_other",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5034,7 +5021,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5065,7 +5052,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5091,7 +5078,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5114,7 +5101,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5136,7 +5123,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5163,7 +5150,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -5190,7 +5177,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -5215,7 +5202,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5238,7 +5225,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22661543741",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5257,7 +5244,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -5282,7 +5269,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766179",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5305,7 +5292,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -5327,7 +5314,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5349,7 +5336,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5373,7 +5360,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766221",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5400,7 +5387,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -5422,7 +5409,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5434,12 +5421,13 @@
   ],
   "found": [],
   "seller": null,
-  "detail": "the site sent back a web page instead of an ads.txt file",
-  "status": "no_ads_txt",
-  "checked": "2026-12-06T20:37+00:00",
+  "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt",
+  "status": "unreachable",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
-  "added": "2026-12-06"
+  "added": "2026-12-06",
+  "last_known": "no_ads_txt"
  },
  "gizbot.com": {
   "domain": "gizbot.com",
@@ -5468,7 +5456,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5491,7 +5479,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -5522,7 +5510,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5544,7 +5532,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5566,7 +5554,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5597,7 +5585,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5619,7 +5607,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5633,7 +5621,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -5661,7 +5649,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5693,7 +5681,7 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5718,7 +5706,7 @@
   "detail": "DIRECT with 764103 (INTERMEDIARY · valuad.io) instead of 23111011252",
   "status": "validated_other",
   "matched": "764103",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5743,7 +5731,7 @@
   "detail": "DIRECT with 764103 (INTERMEDIARY · valuad.io) instead of 23111011252",
   "status": "validated_other",
   "matched": "764103",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5765,7 +5753,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5787,7 +5775,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5809,7 +5797,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5832,7 +5820,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5854,7 +5842,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5880,7 +5868,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5909,7 +5897,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5932,7 +5920,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5954,7 +5942,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -5976,7 +5964,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6002,7 +5990,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6026,7 +6014,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6048,7 +6036,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6070,7 +6058,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6092,7 +6080,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6114,7 +6102,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6136,7 +6124,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6157,7 +6145,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -6179,7 +6167,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6206,7 +6194,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6230,7 +6218,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6256,7 +6244,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23102881096",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6278,7 +6266,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -6302,7 +6290,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23092953156",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6326,7 +6314,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23092953156",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6353,7 +6341,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6378,7 +6366,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900244",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6400,7 +6388,7 @@
   "detail": "",
   "status": "validated",
   "matched": "800901",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6422,7 +6410,7 @@
   "detail": "",
   "status": "validated",
   "matched": "800901",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6436,7 +6424,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -6473,7 +6461,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6492,7 +6480,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -6514,7 +6502,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6536,7 +6524,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6559,7 +6547,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764256",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6582,7 +6570,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6605,7 +6593,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6629,7 +6617,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764260",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6651,7 +6639,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6683,7 +6671,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6707,7 +6695,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22844144527",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6735,7 +6723,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764122",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6757,7 +6745,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6781,7 +6769,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6808,7 +6796,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6831,7 +6819,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6853,7 +6841,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6880,7 +6868,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6902,7 +6890,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6925,7 +6913,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6952,7 +6940,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -6973,7 +6961,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -6999,7 +6987,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766166",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7026,7 +7014,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7048,7 +7036,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7070,7 +7058,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7097,7 +7085,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7129,7 +7117,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7153,7 +7141,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7180,7 +7168,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766165",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7204,7 +7192,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764146",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7235,7 +7223,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7261,7 +7249,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7286,7 +7274,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766166",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7313,7 +7301,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7340,7 +7328,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7367,7 +7355,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766165",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7388,7 +7376,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -7410,7 +7398,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7436,7 +7424,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7460,7 +7448,7 @@
   "detail": "DIRECT with 23092953156 (BOTH · calcionapoli24.it) instead of 22785811991",
   "status": "validated_other",
   "matched": "23092953156",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7485,7 +7473,7 @@
   "detail": "",
   "status": "validated",
   "matched": "10656025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7513,7 +7501,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7537,7 +7525,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7563,7 +7551,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7599,7 +7587,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22843845813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7624,7 +7612,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -7647,7 +7635,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7678,7 +7666,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7697,7 +7685,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -7724,7 +7712,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23102881096",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7749,7 +7737,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23111021923",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7776,7 +7764,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -7801,7 +7789,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7820,7 +7808,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -7842,7 +7830,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7867,7 +7855,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7889,7 +7877,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -7914,7 +7902,7 @@
   "detail": "",
   "status": "validated",
   "matched": "21789626543",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7938,7 +7926,7 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -7965,7 +7953,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -7991,7 +7979,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8015,7 +8003,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8029,7 +8017,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -8057,7 +8045,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8083,7 +8071,7 @@
   "detail": "",
   "status": "validated",
   "matched": "800902",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8105,7 +8093,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8131,7 +8119,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8154,7 +8142,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8168,7 +8156,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -8204,7 +8192,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8226,7 +8214,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8248,7 +8236,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8273,7 +8261,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8299,7 +8287,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8325,7 +8313,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8356,7 +8344,7 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8378,7 +8366,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8405,7 +8393,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8431,7 +8419,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8463,7 +8451,7 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8482,7 +8470,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8506,7 +8494,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8528,7 +8516,7 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23286571436",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8542,7 +8530,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -8568,7 +8556,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766166",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8596,7 +8584,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8623,7 +8611,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8645,7 +8633,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8669,7 +8657,7 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8695,7 +8683,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8717,7 +8705,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8749,7 +8737,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8774,7 +8762,7 @@
   "detail": "",
   "status": "validated",
   "matched": "4470827",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8802,7 +8790,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8830,7 +8818,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8857,7 +8845,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766165",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8882,7 +8870,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8896,7 +8884,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -8922,7 +8910,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766166",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -8943,7 +8931,7 @@
   },
   "detail": "DIRECT with 766219, which is not in copper6.com/sellers.json",
   "status": "id_changed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8964,7 +8952,7 @@
   },
   "detail": "DIRECT with 766219, which is not in copper6.com/sellers.json",
   "status": "id_changed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8985,7 +8973,7 @@
   },
   "detail": "DIRECT with 766219, which is not in copper6.com/sellers.json",
   "status": "id_changed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -9013,7 +9001,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -9035,7 +9023,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9058,7 +9046,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -9088,7 +9076,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9112,7 +9100,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -9138,7 +9126,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766104",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9165,7 +9153,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766165",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9186,7 +9174,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -9208,7 +9196,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9230,7 +9218,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9252,7 +9240,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9274,7 +9262,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9297,7 +9285,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9319,7 +9307,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9341,7 +9329,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9363,7 +9351,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9392,7 +9380,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23329328660",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9419,7 +9407,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9441,7 +9429,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9466,7 +9454,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9501,7 +9489,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9524,7 +9512,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9550,7 +9538,7 @@
   "detail": "",
   "status": "validated",
   "matched": "800902",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9572,7 +9560,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9601,7 +9589,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9628,7 +9616,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -9654,7 +9642,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900233",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9676,7 +9664,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9704,7 +9692,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23286571436",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9726,7 +9714,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9752,7 +9740,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9786,7 +9774,7 @@
   "detail": "",
   "status": "validated",
   "matched": "800906",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9809,7 +9797,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23092953156",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9833,7 +9821,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9855,7 +9843,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9879,7 +9867,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900251",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9903,7 +9891,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9925,7 +9913,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9948,7 +9936,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9962,7 +9950,8 @@
    "800501, RESELLER",
    "900224, DIRECT",
    "748230, RESELLER",
-   "23173019831, DIRECT"
+   "23173019831, DIRECT",
+   "764120, RESELLER"
   ],
   "seller": {
    "id": "900224",
@@ -9973,7 +9962,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -9995,7 +9984,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10017,7 +10006,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10039,7 +10028,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10064,7 +10053,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766179",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10086,7 +10075,7 @@
   "detail": "DIRECT with 761479 (INTERMEDIARY · browsi.com) instead of 764191",
   "status": "validated_other",
   "matched": "761479",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10109,7 +10098,7 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10133,7 +10122,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22844144527",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10154,7 +10143,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10175,7 +10164,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10200,7 +10189,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10224,7 +10213,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10248,7 +10237,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10270,7 +10259,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10292,7 +10281,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10314,7 +10303,7 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 900251",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10347,7 +10336,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10370,7 +10359,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10392,7 +10381,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10414,7 +10403,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10442,7 +10431,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10465,7 +10454,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10492,7 +10481,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10517,7 +10506,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10544,7 +10533,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10566,7 +10555,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10588,7 +10577,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10607,7 +10596,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10629,7 +10618,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10652,7 +10641,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10677,7 +10666,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766179",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10699,7 +10688,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10721,7 +10710,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10743,7 +10732,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10765,7 +10754,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900237",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10787,7 +10776,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10812,7 +10801,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10836,7 +10825,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764182",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10858,7 +10847,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10880,7 +10869,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10902,7 +10891,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10921,7 +10910,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10944,7 +10933,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -10968,7 +10957,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10990,7 +10979,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11012,7 +11001,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11039,7 +11028,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11061,7 +11050,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11086,7 +11075,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11100,7 +11089,7 @@
   "seller": null,
   "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt",
   "status": "unreachable",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06",
@@ -11123,7 +11112,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11145,7 +11134,7 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11167,7 +11156,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11191,7 +11180,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23034179430",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11215,7 +11204,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11241,7 +11230,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11263,7 +11252,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11285,7 +11274,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11307,7 +11296,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11335,7 +11324,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11358,7 +11347,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11382,7 +11371,7 @@
   "detail": "DIRECT with 23096300634 (BOTH · vidverto.com) instead of 23102881096",
   "status": "validated_other",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11411,7 +11400,7 @@
   "detail": "",
   "status": "validated",
   "matched": "107555741",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11433,7 +11422,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11457,7 +11446,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11481,7 +11470,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900251",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11503,7 +11492,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11522,7 +11511,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -11544,7 +11533,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11571,7 +11560,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -11595,7 +11584,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766177",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11617,7 +11606,7 @@
   },
   "detail": "DIRECT with 306, which is not in copper6.com/sellers.json",
   "status": "id_changed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -11639,7 +11628,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11661,7 +11650,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11685,7 +11674,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900251",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11710,7 +11699,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23102881096",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11741,7 +11730,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11765,7 +11754,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22844144527",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11789,7 +11778,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900251",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11811,7 +11800,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11834,7 +11823,7 @@
   "detail": "DIRECT with 748337 (INTERMEDIARY · selectmedia.asia) instead of 900224",
   "status": "validated_other",
   "matched": "748337",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11856,7 +11845,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11882,7 +11871,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -11904,7 +11893,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11931,7 +11920,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -11953,7 +11942,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -11975,7 +11964,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12001,7 +11990,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766177",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12026,7 +12015,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23111021923",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12048,7 +12037,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900219",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12070,7 +12059,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12095,7 +12084,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766166",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12117,7 +12106,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -12144,7 +12133,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12167,7 +12156,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764123",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12190,7 +12179,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12215,7 +12204,7 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12245,7 +12234,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12269,7 +12258,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764157",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12283,7 +12272,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06",
@@ -12306,7 +12295,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12332,7 +12321,7 @@
   "detail": "DIRECT with 764103 (INTERMEDIARY · valuad.io) instead of 23173019831",
   "status": "validated_other",
   "matched": "764103",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12346,7 +12335,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -12371,7 +12360,7 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23173019831",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12395,7 +12384,7 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23286571436",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12417,7 +12406,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12439,7 +12428,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12461,7 +12450,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12484,7 +12473,7 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12509,7 +12498,7 @@
   "detail": "DIRECT with 764103 (INTERMEDIARY · valuad.io) instead of 23111011252",
   "status": "validated_other",
   "matched": "764103",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12531,7 +12520,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12553,7 +12542,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12575,7 +12564,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12597,7 +12586,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12619,7 +12608,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12646,7 +12635,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12668,7 +12657,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12690,7 +12679,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12712,7 +12701,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12740,7 +12729,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12765,7 +12754,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900244",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12791,7 +12780,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764130",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12817,7 +12806,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764130",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12843,7 +12832,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764130",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12865,7 +12854,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12889,7 +12878,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12910,7 +12899,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -12936,7 +12925,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12958,7 +12947,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -12988,7 +12977,7 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13017,7 +13006,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23329328660",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13042,7 +13031,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13063,7 +13052,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -13086,7 +13075,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13109,7 +13098,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -13135,7 +13124,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764130",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13165,7 +13154,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13184,7 +13173,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -13210,7 +13199,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22844144527",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13240,7 +13229,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13267,7 +13256,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -13291,7 +13280,7 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13317,7 +13306,7 @@
   "detail": "",
   "status": "validated",
   "matched": "800574",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13339,7 +13328,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13361,7 +13350,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13386,7 +13375,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22844144527",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13412,7 +13401,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764123",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13434,7 +13423,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13456,7 +13445,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13480,7 +13469,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13507,7 +13496,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900254",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13534,7 +13523,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -13563,7 +13552,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13595,7 +13584,7 @@
   "detail": "DIRECT with 23096300634 (BOTH · vidverto.com) instead of 900246",
   "status": "validated_other",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13620,7 +13609,7 @@
   "detail": "",
   "status": "validated",
   "matched": "800907",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13647,7 +13636,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13671,7 +13660,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13695,7 +13684,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13717,7 +13706,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900219",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13739,7 +13728,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900200",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13766,7 +13755,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766164",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13790,7 +13779,7 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13813,7 +13802,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -13835,7 +13824,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13862,7 +13851,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -13890,7 +13879,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -13912,7 +13901,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13939,7 +13928,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13964,7 +13953,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22477608323",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -13986,7 +13975,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14013,7 +14002,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14039,7 +14028,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14066,7 +14055,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14088,7 +14077,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14110,7 +14099,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14135,7 +14124,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22477608323",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14168,7 +14157,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14187,7 +14176,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -14214,7 +14203,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14248,7 +14237,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14270,7 +14259,7 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14292,7 +14281,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -14316,7 +14305,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23034179430",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14340,7 +14329,7 @@
   "detail": "",
   "status": "validated",
   "matched": "764146",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14354,7 +14343,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -14381,7 +14370,7 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14408,7 +14397,7 @@
   "detail": "",
   "status": "validated",
   "matched": "22691085319",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14435,7 +14424,7 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06"
@@ -14454,7 +14443,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-06T20:37+00:00",
+  "checked": "2026-12-06T20:41+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
