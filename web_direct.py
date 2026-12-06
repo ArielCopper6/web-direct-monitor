@@ -155,7 +155,8 @@ def fetch_ads_txt(domain):
                 ctype, text = _get(url, verify=False)
             if looks_like_ads_txt(ctype, text):
                 return text, None
-            errors.append("missing: the site sent back a web page instead of an ads.txt file")
+            # a web page instead of the file is usually a bot check, so we can't tell
+            errors.append("the site sent back a web page (probably a bot check) instead of its ads.txt")
         except urllib.error.HTTPError as e:
             errors.append(f"missing: HTTP {e.code}" if e.code in (404, 410) else f"HTTP {e.code}")
         except Exception as e:  # timeouts, DNS, TLS, ...

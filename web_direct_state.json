@@ -11098,12 +11098,13 @@
   ],
   "found": [],
   "seller": null,
-  "detail": "the site sent back a web page instead of an ads.txt file",
-  "status": "no_ads_txt",
+  "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt",
+  "status": "unreachable",
   "checked": "2026-12-06T20:37+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
-  "added": "2026-12-06"
+  "added": "2026-12-06",
+  "last_known": "validated"
  },
  "saturdayblitz.com": {
   "domain": "saturdayblitz.com",
