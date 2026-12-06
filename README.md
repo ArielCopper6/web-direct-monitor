@@ -10,6 +10,7 @@ A website is **validated** when both are true:
 
 The page lists **only the validated websites** (lost ones are tracked in the weekly Adtimizer dashboard).
 Every website on the list is still checked each night, and it shows up again as soon as it validates.
+- Alert at the top: websites that were validated and lost it in the last 7 days, with what changed in their ads.txt.
 - "Different ID": still validated, but with a Copper6 DIRECT ID other than the one on the list.
 - "Couldn't check tonight": the site blocked us or timed out; it stays on the page from its last check.
 

@@ -183,6 +183,8 @@ code { font-size: 12px; background: var(--accent-soft); padding: 1px 4px; border
 
   <div class="tiles" id="tiles"></div>
 
+  <section class="card alerts" id="alerts" hidden></section>
+
   <section class="card">
     <div class="card-head">
       <div>
@@ -232,6 +234,33 @@ const DATA = /*__DATA__*/null;
     ["With a different Copper6 ID", nOther, "var(--accent)", "DIRECT with another ID that's in our sellers.json"],
     ["Couldn't check tonight", nBlocked, "var(--text-muted)", "site blocked us; shown from its last check"],
   ].map(([l, v, c, n]) => `<div class="tile"><div class="label"><span class="swatch" style="background:${c}"></span>${l}</div><div class="value">${v}</div><div class="note">${esc(n)}</div></div>`).join("");
+
+  // ---------- alert: validated before, not anymore ----------
+  const S = DATA.statuses;
+  const daysAgo = n => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+  const listed = new Set(DATA.sites.map(s => s.domain));
+  const current = Object.fromEntries(DATA.sites.map(s => [s.domain, s]));
+  const latestLoss = {};
+  (DATA.changes || []).forEach(c => {
+    const wasOk = c.was_validated ?? good(c.from);
+    if (c.date >= daysAgo(7) && wasOk && !good(c.to) && c.to !== "unreachable") latestLoss[c.domain] = c;
+  });
+  // only websites still on the list and still not validated (a site that came back drops out)
+  const lost = Object.values(latestLoss).filter(c => listed.has(c.domain) && !isShown(current[c.domain]))
+    .sort((a, b) => b.date.localeCompare(a.date) || a.domain.localeCompare(b.domain));
+  const al = $("alerts");
+  al.hidden = !runs.length;
+  al.classList.toggle("quiet", !lost.length);
+  al.innerHTML = lost.length
+    ? `<h2><span class="alert-icon">!</span>${lost.length} website${lost.length > 1 ? "s" : ""} lost validation in the last 7 days</h2>
+       <div class="table-wrap" style="margin-top:8px"><table>
+         <tr><th>Date</th><th>Website</th><th>What happened</th><th>copper6.com lines in ads.txt now</th></tr>
+         ${lost.map(c => `<tr class="alert-row"><td style="white-space:nowrap">${c.date}</td>
+           <td><a href="https://${esc(c.domain)}/ads.txt" target="_blank" rel="noopener">${esc(c.domain)}</a></td>
+           <td><b>${esc(S[c.to] || c.to)}</b>${c.detail ? `<div class="sub">${esc(c.detail)}</div>` : ""}</td>
+           <td>${(c.found || []).length ? c.found.map(esc).join("<br>") : '<span class="muted">none</span>'}</td></tr>`).join("")}
+       </table></div>`
+    : `<h2><span class="alert-icon">✓</span>No website lost validation in the last 7 days</h2>`;
 
   // ---------- table ----------
   const state = { k: "", q: "" };

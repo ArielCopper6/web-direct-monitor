@@ -270,8 +270,11 @@ def save_results(results, run_date, now):
         elif r["status"] == "unreachable":
             r["last_known"] = old.get("last_known")
         if prev and prev != r["status"]:
+            # "was validated" also covers a site that blocked a check in between
+            was_ok = prev in GOOD or (prev == "unreachable" and old.get("last_known") in GOOD)
             changes.append({"date": run_date, "domain": d, "from": prev, "to": r["status"],
-                            "detail": r.get("detail", "")})
+                            "was_validated": was_ok, "detail": r.get("detail", ""),
+                            "found": r.get("found", [])})
         state[d] = r
     STATE_FILE.write_text(json.dumps(dict(sorted(state.items())), indent=1, ensure_ascii=False) + "\n")
     if changes:
