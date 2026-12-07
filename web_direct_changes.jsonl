@@ -13,3 +13,6 @@
 {"date": "2026-12-06", "domain": "24h.com.vn", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "URLError: timed out", "found": []}
 {"date": "2026-12-06", "domain": "24h.com.vn", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["23173019831, DIRECT", "22891905226, DIRECT", "766197, RESELLER", "766174, RESELLER", "766102, RESELLER", "23033711203, RESELLER", "23096300634, DIRECT", "22785811991, DIRECT"]}
 {"date": "2026-12-06", "domain": "bzi.ro", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 429", "found": []}
+{"date": "2026-12-06", "domain": "afasiaarchzine.com", "from": "validated_other", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
+{"date": "2026-12-06", "domain": "bzi.ro", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["764097, RESELLER", "764117, RESELLER", "23096300634, DIRECT", "23033711203, RESELLER"]}
+{"date": "2026-12-06", "domain": "keresztlabda.hu", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
