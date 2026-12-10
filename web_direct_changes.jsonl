@@ -20,3 +20,7 @@
 {"date": "2026-12-08", "domain": "keresztlabda.hu", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["23096300634, DIRECT", "764120, RESELLER"]}
 {"date": "2026-12-08", "domain": "madhyamam.com", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
 {"date": "2026-12-08", "domain": "techqub.com", "from": "validated", "to": "line_removed", "was_validated": true, "detail": "only RESELLER copper6.com lines, none with our ID", "found": ["23033711203, RESELLER", "23033711203, RESLLER", "764117, RESELLER", "766168, RESELLER", "766174, RESELLER", "766228, RESELLER", "916010, RESELLER"]}
+{"date": "2026-12-09", "domain": "entertainment-focus.com", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["23030484813, DIRECT"]}
+{"date": "2026-12-09", "domain": "modewoche.de", "from": "validated", "to": "no_ads_txt", "was_validated": true, "detail": "HTTP 404", "found": []}
+{"date": "2026-12-09", "domain": "bzi.ro", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 429", "found": []}
+{"date": "2026-12-09", "domain": "the-star.co.ke", "from": "validated_other", "to": "unreachable", "was_validated": true, "detail": "HTTP 521", "found": []}
