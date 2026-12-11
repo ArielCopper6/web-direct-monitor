@@ -24,3 +24,7 @@
 {"date": "2026-12-09", "domain": "modewoche.de", "from": "validated", "to": "no_ads_txt", "was_validated": true, "detail": "HTTP 404", "found": []}
 {"date": "2026-12-09", "domain": "bzi.ro", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 429", "found": []}
 {"date": "2026-12-09", "domain": "the-star.co.ke", "from": "validated_other", "to": "unreachable", "was_validated": true, "detail": "HTTP 521", "found": []}
+{"date": "2026-12-10", "domain": "bzi.ro", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["764097, RESELLER", "764117, RESELLER", "23096300634, DIRECT", "23033711203, RESELLER"]}
+{"date": "2026-12-10", "domain": "capital.gr", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
+{"date": "2026-12-10", "domain": "the-star.co.ke", "from": "unreachable", "to": "validated_other", "was_validated": true, "detail": "DIRECT with 764103 (INTERMEDIARY · valuad.io) instead of 23173019831", "found": ["766102, RESELLER", "764103, DIRECT", "764120, RESELLER", "23033711203, RESELLER", "766174, RESELLER"]}
+{"date": "2026-12-10", "domain": "detik.com", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "URLError: _ssl.c:994: The handshake operation timed out", "found": []}
