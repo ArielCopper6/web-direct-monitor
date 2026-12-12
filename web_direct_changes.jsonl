@@ -28,3 +28,6 @@
 {"date": "2026-12-10", "domain": "capital.gr", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
 {"date": "2026-12-10", "domain": "the-star.co.ke", "from": "unreachable", "to": "validated_other", "was_validated": true, "detail": "DIRECT with 764103 (INTERMEDIARY · valuad.io) instead of 23173019831", "found": ["766102, RESELLER", "764103, DIRECT", "764120, RESELLER", "23033711203, RESELLER", "766174, RESELLER"]}
 {"date": "2026-12-10", "domain": "detik.com", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "URLError: _ssl.c:994: The handshake operation timed out", "found": []}
+{"date": "2026-12-11", "domain": "e-radio.gr", "from": "validated", "to": "line_removed", "was_validated": true, "detail": "only RESELLER copper6.com lines, none with our ID", "found": ["764227, RESELLER", "764120, RESELLER"]}
+{"date": "2026-12-11", "domain": "bzi.ro", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 429", "found": []}
+{"date": "2026-12-11", "domain": "athinorama.gr", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
