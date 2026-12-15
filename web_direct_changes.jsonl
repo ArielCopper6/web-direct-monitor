@@ -63,3 +63,7 @@
 {"date": "2026-12-13", "domain": "bzi.ro", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["764097, RESELLER", "764117, RESELLER", "23096300634, DIRECT", "23033711203, RESELLER"]}
 {"date": "2026-12-13", "domain": "capital.gr", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["900228, DIRECT", "766102, RESELLER", "764097, RESELLER", "23096300634, DIRECT", "766125, RESELLER"]}
 {"date": "2026-12-13", "domain": "netflu.com.br", "from": "line_removed", "to": "unreachable", "was_validated": false, "detail": "URLError: timed out", "found": []}
+{"date": "2026-12-14", "domain": "redcafe.net", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
+{"date": "2026-12-14", "domain": "bzi.ro", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 429", "found": []}
+{"date": "2026-12-14", "domain": "netflu.com.br", "from": "unreachable", "to": "line_removed", "was_validated": false, "detail": "only RESELLER copper6.com lines, none with our ID", "found": ["766102, RESELLER", "764312, RESELLER", "766197, RESELLER"]}
+{"date": "2026-12-14", "domain": "cari.com.my", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
