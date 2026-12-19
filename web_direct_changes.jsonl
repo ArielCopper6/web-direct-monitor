@@ -77,3 +77,4 @@
 {"date": "2026-12-17", "domain": "bzi.ro", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["764097, RESELLER", "764117, RESELLER", "23096300634, DIRECT", "23033711203, RESELLER"]}
 {"date": "2026-12-17", "domain": "capital.gr", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["900228, DIRECT", "766102, RESELLER", "764097, RESELLER", "23096300634, DIRECT", "766125, RESELLER"]}
 {"date": "2026-12-17", "domain": "detik.com", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["800501, RESELLER", "900224, DIRECT", "23173019831, DIRECT", "766102, RESELLER", "764120, RESELLER", "764117, RESELLER", "23096300634, DIRECT", "23033711203, RESELLER", "766174, RESELLER", "766197, RESELLER"]}
+{"date": "2026-12-18", "domain": "etnet.com.hk", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
