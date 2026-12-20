@@ -25,9 +25,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22844144527",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "110min.de": {
@@ -55,9 +55,9 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "123greetings.com": {
@@ -82,9 +82,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23030484813",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "12thmanrising.com": {
@@ -104,9 +104,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "24h.com.vn": {
@@ -133,9 +133,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22891905226",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-16",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "365scores.com": {
@@ -155,9 +155,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "5ingredients15minutes.com": {
@@ -179,9 +179,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "8bgames.com": {
@@ -201,7 +201,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-08",
   "last_validated": "2026-12-07",
   "added": "2026-12-06"
@@ -223,9 +223,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "9and10news.com": {
@@ -248,9 +248,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22866439000",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "a24.com": {
@@ -276,9 +276,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "abc.es": {
@@ -302,9 +302,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "abc12.com": {
@@ -329,9 +329,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "abplive.com": {
@@ -348,7 +348,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -370,9 +370,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900200",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "actionnewsnow.com": {
@@ -397,9 +397,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "adevarul.ro": {
@@ -423,9 +423,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "adjuka.com": {
@@ -446,9 +446,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900201",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "adme.media": {
@@ -471,9 +471,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766231",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "afasiaarchzine.com": {
@@ -495,9 +495,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "affaritaliani.it": {
@@ -519,9 +519,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23092953156",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "agriniopress.gr": {
@@ -533,7 +533,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -556,9 +556,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "allabouthealth.today": {
@@ -579,7 +579,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -601,9 +601,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "allfreecrochet.com": {
@@ -625,9 +625,9 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "allfreeknitting.com": {
@@ -649,9 +649,9 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "allucanheat.com": {
@@ -671,9 +671,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "alt-codes.net": {
@@ -696,9 +696,9 @@
   "detail": "DIRECT with 900216 (INTERMEDIARY · landocspe.com) instead of 23030484813",
   "status": "validated_other",
   "matched": "900216",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "amarujala.com": {
@@ -715,7 +715,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -736,7 +736,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -763,9 +763,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764215",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "americanjournaldaily.com": {
@@ -786,9 +786,9 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "americanthinker.com": {
@@ -810,9 +810,9 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "and-more.co": {
@@ -835,9 +835,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764130",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "answeredfaith.com": {
@@ -857,9 +857,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of decide2025",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "apexnews-latam.com": {
@@ -885,9 +885,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23111021923",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "apexnews.com": {
@@ -913,9 +913,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23111021923",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "applevalleynewsnow.com": {
@@ -940,9 +940,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766165",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "aroundthefoghorn.com": {
@@ -962,9 +962,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "aroyalpain.com": {
@@ -984,9 +984,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "arrowheadaddict.com": {
@@ -1006,9 +1006,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "asiaone.com": {
@@ -1030,9 +1030,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900202",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "astralflare.top": {
@@ -1058,9 +1058,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "athinorama.gr": {
@@ -1084,9 +1084,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-15",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "atlasobscura.com": {
@@ -1106,9 +1106,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "aubtu.biz": {
@@ -1129,7 +1129,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -1160,9 +1160,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764122",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "autzenzoo.com": {
@@ -1182,9 +1182,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "awaybackgone.com": {
@@ -1204,9 +1204,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "awinninghabit.com": {
@@ -1226,9 +1226,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "badgerofhonor.com": {
@@ -1248,9 +1248,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "balldurham.com": {
@@ -1270,9 +1270,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "bamahammer.com": {
@@ -1292,9 +1292,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "bamsmackpow.com": {
@@ -1314,9 +1314,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "bangkokpost.com": {
@@ -1338,9 +1338,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "beargoggleson.com": {
@@ -1360,9 +1360,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "behindthebuckpass.com": {
@@ -1382,9 +1382,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "besoccer.com": {
@@ -1414,9 +1414,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "bestcrosswords.com": {
@@ -1437,9 +1437,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "bestlifeoutlook.com": {
@@ -1465,9 +1465,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23111021923",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "beyondtheflag.com": {
@@ -1487,9 +1487,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "bigredlouie.com": {
@@ -1509,9 +1509,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "birdswatcher.com": {
@@ -1531,9 +1531,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "bitbrucke.net": {
@@ -1561,7 +1561,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -1584,9 +1584,9 @@
   "detail": "",
   "status": "validated",
   "matched": "800950",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "blackandteal.com": {
@@ -1606,9 +1606,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "blackenterprise.com": {
@@ -1628,7 +1628,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -1650,9 +1650,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "blacknews.com": {
@@ -1669,7 +1669,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -1691,9 +1691,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "bloggingdirty.com": {
@@ -1713,9 +1713,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "blogredmachine.com": {
@@ -1735,9 +1735,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "bluelinestation.com": {
@@ -1757,9 +1757,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "bluemanhoop.com": {
@@ -1779,9 +1779,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "bluestacks.com": {
@@ -1798,7 +1798,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -1833,9 +1833,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "boltbeat.com": {
@@ -1855,9 +1855,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "bosoxinjection.com": {
@@ -1877,9 +1877,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "botasot.info": {
@@ -1891,7 +1891,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-15",
   "last_validated": "2026-12-14",
   "added": "2026-12-06",
@@ -1917,9 +1917,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23102881096",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "brasil247.com": {
@@ -1939,7 +1939,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -1962,9 +1962,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766231",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "broadstreetbuzz.com": {
@@ -1984,9 +1984,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "buffalowdown.com": {
@@ -2006,9 +2006,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "burgerpixel.net": {
@@ -2028,9 +2028,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "businessdailyafrica.com": {
@@ -2051,9 +2051,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "bustingbrackets.com": {
@@ -2073,9 +2073,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "bzi.ro": {
@@ -2083,25 +2083,15 @@
   "ids": [
    "23096300634"
   ],
-  "found": [
-   "764097, RESELLER",
-   "764117, RESELLER",
-   "23096300634, DIRECT",
-   "23033711203, RESELLER"
-  ],
-  "seller": {
-   "id": "23096300634",
-   "type": "BOTH",
-   "domain": "vidverto.com",
-   "name": "vidverto.com"
-  },
-  "detail": "",
-  "status": "validated",
-  "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
-  "since": "2026-12-17",
+  "found": [],
+  "seller": null,
+  "detail": "HTTP 429",
+  "status": "unreachable",
+  "checked": "2026-12-20T05:00+00:00",
+  "since": "2026-12-19",
   "last_validated": "2026-12-18",
-  "added": "2026-12-06"
+  "added": "2026-12-06",
+  "last_known": "validated"
  },
  "cadaminuto.com.br": {
   "domain": "cadaminuto.com.br",
@@ -2123,9 +2113,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "calcionapoli24.it": {
@@ -2146,9 +2136,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23092953156",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "calltothepen.com": {
@@ -2168,9 +2158,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "canadamirror.com": {
@@ -2195,9 +2185,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "canal26.com": {
@@ -2219,9 +2209,9 @@
   "detail": "DIRECT with 22785811991 (BOTH · besoccer.com) instead of 22844144527",
   "status": "validated_other",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "cancan.ro": {
@@ -2242,7 +2232,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2264,9 +2254,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "capital.gr": {
@@ -2290,9 +2280,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-17",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "cardiaccane.com": {
@@ -2312,9 +2302,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "careerindia.com": {
@@ -2347,9 +2337,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "cari.com.my": {
@@ -2361,7 +2351,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-14",
   "last_validated": "2026-12-13",
   "added": "2026-12-06",
@@ -2384,9 +2374,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "causewaycrowd.com": {
@@ -2406,9 +2396,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "channel3000.com": {
@@ -2433,9 +2423,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766165",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "chatblink.com": {
@@ -2454,7 +2444,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2476,7 +2466,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2500,7 +2490,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2514,7 +2504,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -2543,9 +2533,9 @@
   "detail": "",
   "status": "validated",
   "matched": "10656025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "chopchat.com": {
@@ -2565,9 +2555,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "cienradios.com": {
@@ -2586,7 +2576,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2617,9 +2607,9 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "cineulagam.com": {
@@ -2643,9 +2633,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "clarin.com": {
@@ -2670,9 +2660,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "classicreload.com": {
@@ -2691,7 +2681,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2713,7 +2703,7 @@
   },
   "detail": "DIRECT with 306, which is not in copper6.com/sellers.json",
   "status": "id_changed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -2740,9 +2730,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "climbingtalshill.com": {
@@ -2762,9 +2752,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "clipperholics.com": {
@@ -2784,9 +2774,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "cliqueduplateau.com": {
@@ -2808,9 +2798,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "colunadofla.com": {
@@ -2833,9 +2823,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "cometfall.top": {
@@ -2861,9 +2851,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "comingsoon.it": {
@@ -2884,9 +2874,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23092953156",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "consejosytrucos.co": {
@@ -2910,9 +2900,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764130",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "conservativebrief.com": {
@@ -2934,9 +2924,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "cosmo.ph": {
@@ -2958,9 +2948,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900251",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "cosmopolitan.com.hk": {
@@ -2980,9 +2970,9 @@
   "detail": "",
   "status": "validated",
   "matched": "800904",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "courrierlaval.com": {
@@ -3003,9 +2993,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "creaders.net": {
@@ -3027,9 +3017,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900207",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "cronista.com": {
@@ -3054,9 +3044,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "crossroadstoday.com": {
@@ -3081,9 +3071,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766165",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "crypticwhimsy.top": {
@@ -3109,9 +3099,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "crystalheart.top": {
@@ -3138,9 +3128,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23173019831",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ctvdb.de": {
@@ -3170,9 +3160,9 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "cubbiescrib.com": {
@@ -3192,9 +3182,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "cybermen.com": {
@@ -3218,9 +3208,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23286571436",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "daebak.tokyo": {
@@ -3243,9 +3233,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "daily.co.jp": {
@@ -3268,9 +3258,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764146",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dailycaller.com": {
@@ -3291,9 +3281,9 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dailyknicks.com": {
@@ -3313,9 +3303,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dairylandexpress.com": {
@@ -3335,9 +3325,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dalechatea.me": {
@@ -3357,7 +3347,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -3380,9 +3370,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dawgpounddaily.com": {
@@ -3402,9 +3392,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dawindycity.com": {
@@ -3424,9 +3414,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dawn.com": {
@@ -3458,9 +3448,9 @@
   "detail": "",
   "status": "validated",
   "matched": "10656025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dawn.gg": {
@@ -3481,9 +3471,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766230",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dawnofthedawg.com": {
@@ -3503,9 +3493,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dearoldgold.com": {
@@ -3525,9 +3515,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "deccanherald.com": {
@@ -3550,9 +3540,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "demonlord.cc": {
@@ -3578,9 +3568,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "detik.com": {
@@ -3609,9 +3599,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-17",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "detroitjockcity.com": {
@@ -3631,9 +3621,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "diariolibre.com": {
@@ -3653,9 +3643,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dimsumdaily.hk": {
@@ -3667,7 +3657,7 @@
   "seller": null,
   "detail": "HTTP 520",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -3697,9 +3687,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "districtondeck.com": {
@@ -3719,9 +3709,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dnaindia.com": {
@@ -3746,9 +3736,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dobrenoviny.sk": {
@@ -3769,9 +3759,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dochord.com": {
@@ -3793,9 +3783,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dodgersway.com": {
@@ -3815,9 +3805,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dorama.land": {
@@ -3839,9 +3829,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23107559237",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "doramaland.plus": {
@@ -3863,9 +3853,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23107559237",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "drivespark.com": {
@@ -3896,9 +3886,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "duckstreet.net": {
@@ -3918,7 +3908,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -3940,9 +3930,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "dziennik.pl": {
@@ -3970,9 +3960,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "e-radio.gr": {
@@ -3995,9 +3985,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-12",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ebony.com": {
@@ -4019,9 +4009,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22679360301",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ebonybird.com": {
@@ -4041,9 +4031,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "echoinglight.cc": {
@@ -4070,9 +4060,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23173019831",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "echoingshade.top": {
@@ -4098,9 +4088,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "economictimes.com": {
@@ -4123,9 +4113,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900244",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "editorinleaf.com": {
@@ -4145,9 +4135,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "educationtimes.com": {
@@ -4169,9 +4159,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900244",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "elconfidencial.com": {
@@ -4191,7 +4181,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -4217,9 +4207,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22844144527",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "elespanol.com": {
@@ -4249,9 +4239,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "elespectador.com": {
@@ -4273,9 +4263,9 @@
   "detail": "DIRECT with 23111011252 (BOTH · athina360.gr) instead of 22785811991",
   "status": "validated_other",
   "matched": "23111011252",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "elle.com.hk": {
@@ -4296,9 +4286,9 @@
   "detail": "",
   "status": "validated",
   "matched": "800904",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "elle.gr": {
@@ -4322,9 +4312,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "elmanana.com.mx": {
@@ -4345,9 +4335,9 @@
   "detail": "",
   "status": "validated",
   "matched": "10656025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "elmundo.es": {
@@ -4367,7 +4357,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -4391,9 +4381,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "elperuano.pe": {
@@ -4416,9 +4406,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23329328660",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "eluniverso.com": {
@@ -4444,9 +4434,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "entertainment-focus.com": {
@@ -4466,9 +4456,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-09",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "esladvice.com": {
@@ -4492,9 +4482,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "esquire.com.gr": {
@@ -4518,9 +4508,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "esquirehk.com": {
@@ -4541,9 +4531,9 @@
   "detail": "",
   "status": "validated",
   "matched": "800904",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "esquiremag.ph": {
@@ -4565,9 +4555,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900251",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "etnet.com.hk": {
@@ -4575,15 +4565,29 @@
   "ids": [
    "900226"
   ],
-  "found": [],
-  "seller": null,
-  "detail": "HTTP 403",
-  "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
-  "since": "2026-12-18",
-  "last_validated": "2026-12-17",
-  "added": "2026-12-06",
-  "last_known": "validated"
+  "found": [
+   "766102, RESELLER",
+   "748337, DIRECT",
+   "900226, DIRECT",
+   "23033711203, RESELLER",
+   "764097, RESELLER",
+   "900226, ?DIRECT",
+   "764120, RESELLER",
+   "766118, RESELLER"
+  ],
+  "seller": {
+   "id": "900226",
+   "type": "PUBLISHER",
+   "domain": "etnet.com.hk",
+   "name": "ET Net Limited"
+  },
+  "detail": "",
+  "status": "validated",
+  "matched": "900226",
+  "checked": "2026-12-20T05:00+00:00",
+  "since": "2026-12-19",
+  "last_validated": "2026-12-19",
+  "added": "2026-12-06"
  },
  "eyesonisles.com": {
   "domain": "eyesonisles.com",
@@ -4602,9 +4606,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ezone.hk": {
@@ -4624,9 +4628,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900213",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "fakty.com.ua": {
@@ -4648,9 +4652,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "familysurf.de": {
@@ -4678,9 +4682,9 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "fanmtl.com": {
@@ -4710,9 +4714,9 @@
   "detail": "DIRECT with 22785811991 (BOTH · besoccer.com) instead of 23173019831",
   "status": "validated_other",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "fansided.com": {
@@ -4732,9 +4736,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "farmville2free.com": {
@@ -4755,9 +4759,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22661543741",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "femme.de": {
@@ -4785,9 +4789,9 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "fenrirealm.com": {
@@ -4814,9 +4818,9 @@
   "detail": "DIRECT with 23096300634 (BOTH · vidverto.com) instead of 23286571436",
   "status": "validated_other",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "fightinggobbler.com": {
@@ -4836,9 +4840,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "filmibeat.com": {
@@ -4871,9 +4875,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "financenooks.com": {
@@ -4903,9 +4907,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "flywareagle.com": {
@@ -4925,9 +4929,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "folhamax.com": {
@@ -4949,9 +4953,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "football-talk.co.uk": {
@@ -4963,7 +4967,7 @@
   "seller": null,
   "detail": "HTTP 429",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -4990,9 +4994,9 @@
   "detail": "DIRECT with 23096300634 (BOTH · vidverto.com) instead of 21789626543",
   "status": "validated_other",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "forbesgreece.gr": {
@@ -5016,9 +5020,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "forsal.pl": {
@@ -5047,9 +5051,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "fotomac.com.tr": {
@@ -5073,9 +5077,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "francoischarron.com": {
@@ -5096,9 +5100,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "friarsonbase.com": {
@@ -5118,9 +5122,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "frostbloom.top": {
@@ -5146,9 +5150,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "frostwood.top": {
@@ -5174,9 +5178,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "futbolenvivochile.com": {
@@ -5199,9 +5203,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "fv2freegifts.org": {
@@ -5222,9 +5226,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22661543741",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "gamaverse.com": {
@@ -5241,7 +5245,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -5266,9 +5270,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766179",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "gandul.ro": {
@@ -5289,7 +5293,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -5311,9 +5315,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "gbmwolverine.com": {
@@ -5333,9 +5337,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "geeksforgeeks.org": {
@@ -5357,9 +5361,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766221",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ghostblade.top": {
@@ -5385,9 +5389,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23173019831",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "gigemgazette.com": {
@@ -5407,9 +5411,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "github.io": {
@@ -5421,7 +5425,7 @@
   "seller": null,
   "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06",
@@ -5454,9 +5458,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "glance.com": {
@@ -5477,7 +5481,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -5508,9 +5512,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "gmenhq.com": {
@@ -5530,9 +5534,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "gonepuckwild.com": {
@@ -5552,9 +5556,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "goodreturns.in": {
@@ -5583,9 +5587,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "gooya.com": {
@@ -5605,9 +5609,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "govtrack.us": {
@@ -5619,7 +5623,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -5647,9 +5651,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "gzones.de": {
@@ -5679,9 +5683,9 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "haaretz.co.il": {
@@ -5704,9 +5708,9 @@
   "detail": "DIRECT with 764103 (INTERMEDIARY · valuad.io) instead of 23111011252",
   "status": "validated_other",
   "matched": "764103",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "haaretz.com": {
@@ -5729,9 +5733,9 @@
   "detail": "DIRECT with 764103 (INTERMEDIARY · valuad.io) instead of 23111011252",
   "status": "validated_other",
   "matched": "764103",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "hailfloridahail.com": {
@@ -5751,9 +5755,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "hailwv.com": {
@@ -5773,9 +5777,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "halohangout.com": {
@@ -5795,9 +5799,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "hani.co.kr": {
@@ -5818,9 +5822,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "hardwoodhoudini.com": {
@@ -5840,9 +5844,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "harpersbazaar.gr": {
@@ -5866,9 +5870,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "hellosehat.com": {
@@ -5895,9 +5899,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "herzindagi.com": {
@@ -5918,9 +5922,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "hiddenremote.com": {
@@ -5940,9 +5944,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "highposthoops.com": {
@@ -5962,9 +5966,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "historia.ro": {
@@ -5988,9 +5992,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "hollywoodpq.com": {
@@ -6012,9 +6016,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "hookemheadlines.com": {
@@ -6034,9 +6038,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "hoosierstateofmind.com": {
@@ -6056,9 +6060,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "horseshoeheroes.com": {
@@ -6078,9 +6082,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "hotspurhq.com": {
@@ -6100,9 +6104,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "housethathankbuilt.com": {
@@ -6122,9 +6126,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "humanornot.so": {
@@ -6143,7 +6147,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -6165,9 +6169,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ibctamil.com": {
@@ -6192,9 +6196,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ibctamilnadu.com": {
@@ -6216,9 +6220,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "iefimerida.gr": {
@@ -6242,9 +6246,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23102881096",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ig.com.br": {
@@ -6264,7 +6268,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -6288,9 +6292,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23092953156",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "iltirreno.it": {
@@ -6312,9 +6316,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23092953156",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "india.com": {
@@ -6339,9 +6343,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "indiatimes.com": {
@@ -6364,9 +6368,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900244",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "indiatv.in": {
@@ -6386,9 +6390,9 @@
   "detail": "",
   "status": "validated",
   "matched": "800901",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "indiatvnews.com": {
@@ -6408,9 +6412,9 @@
   "detail": "",
   "status": "validated",
   "matched": "800901",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "infokids.gr": {
@@ -6422,7 +6426,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -6459,9 +6463,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "inpvp.net": {
@@ -6478,7 +6482,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -6500,9 +6504,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "insidetheloudhouse.com": {
@@ -6522,9 +6526,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "itmedia.co.jp": {
@@ -6545,9 +6549,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764256",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "jagran.com": {
@@ -6568,9 +6572,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "jagranjosh.com": {
@@ -6591,9 +6595,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "japantimes.co.jp": {
@@ -6615,9 +6619,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764260",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "jaysjournal.com": {
@@ -6637,9 +6641,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "jbzd.com.pl": {
@@ -6669,9 +6673,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "jornada.com.mx": {
@@ -6693,9 +6697,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22844144527",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "jornaldacidadeonline.com.br": {
@@ -6721,9 +6725,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764122",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "justblogbaby.com": {
@@ -6743,9 +6747,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "jutarnji.hr": {
@@ -6767,9 +6771,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "jvpnews.com": {
@@ -6794,9 +6798,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kapook.com": {
@@ -6817,9 +6821,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kckingdom.com": {
@@ -6839,9 +6843,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kdrv.com": {
@@ -6866,9 +6870,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "keepingitheel.com": {
@@ -6888,9 +6892,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "keresztlabda.hu": {
@@ -6911,9 +6915,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-08",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kezi.com": {
@@ -6938,9 +6942,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "khaleejtimes.com": {
@@ -6959,7 +6963,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -6985,9 +6989,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766166",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kimt.com": {
@@ -7012,9 +7016,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kingjamesgospel.com": {
@@ -7034,9 +7038,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kingsofkauffman.com": {
@@ -7056,9 +7060,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kitv.com": {
@@ -7083,9 +7087,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "klickaud.org": {
@@ -7114,9 +7118,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "klopotenko.com": {
@@ -7138,9 +7142,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "koamnewsnow.com": {
@@ -7165,9 +7169,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766165",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kobe-np.co.jp": {
@@ -7189,9 +7193,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764146",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kollypress.com": {
@@ -7219,9 +7223,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kompas.tv": {
@@ -7245,9 +7249,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kulr8.com": {
@@ -7270,9 +7274,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766166",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kvoa.com": {
@@ -7297,9 +7301,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kwwl.com": {
@@ -7324,9 +7328,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "kxly.com": {
@@ -7351,9 +7355,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766165",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "labaroviola.com": {
@@ -7370,7 +7374,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -7392,9 +7396,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "lankasri.com": {
@@ -7418,9 +7422,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "lanuovasardegna.it": {
@@ -7442,9 +7446,9 @@
   "detail": "DIRECT with 23092953156 (BOTH · calcionapoli24.it) instead of 22785811991",
   "status": "validated_other",
   "matched": "23092953156",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "lapatilla.com": {
@@ -7467,9 +7471,9 @@
   "detail": "",
   "status": "validated",
   "matched": "10656025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "lapoliticaonline.com": {
@@ -7495,9 +7499,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "larazon.es": {
@@ -7519,9 +7523,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "larepublica.pe": {
@@ -7545,9 +7549,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "las2orillas.co": {
@@ -7582,9 +7586,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22843845813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "lateja.cr": {
@@ -7607,7 +7611,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -7630,9 +7634,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "libero.pe": {
@@ -7661,9 +7665,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "lifeder.com": {
@@ -7680,7 +7684,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -7707,9 +7711,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23102881096",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "livenewsof.com": {
@@ -7732,9 +7736,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23111021923",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "logicgate.top": {
@@ -7760,9 +7764,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "lol.ps": {
@@ -7785,9 +7789,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "lolalytics.com": {
@@ -7804,7 +7808,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -7826,9 +7830,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "losandes.com.ar": {
@@ -7851,9 +7855,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "losarcanos.com": {
@@ -7873,7 +7877,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -7898,9 +7902,9 @@
   "detail": "",
   "status": "validated",
   "matched": "21789626543",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "lucianne.com": {
@@ -7922,9 +7926,9 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "lumyrix.cc": {
@@ -7947,7 +7951,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -7973,9 +7977,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "madhyamam.com": {
@@ -7987,7 +7991,7 @@
   "seller": null,
   "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-08",
   "last_validated": "2026-12-07",
   "added": "2026-12-06",
@@ -8002,7 +8006,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -8030,9 +8034,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "manoramaonline.com": {
@@ -8056,9 +8060,9 @@
   "detail": "",
   "status": "validated",
   "matched": "800902",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "manutdnews.com": {
@@ -8079,7 +8083,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8105,9 +8109,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "mediafax.ro": {
@@ -8128,7 +8132,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8142,7 +8146,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -8178,9 +8182,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "mentalfloss.com": {
@@ -8200,9 +8204,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "metatft.com": {
@@ -8222,7 +8226,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8247,9 +8251,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "meteored.com.ar": {
@@ -8273,9 +8277,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "meteored.mx": {
@@ -8299,9 +8303,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "metzger-suche.de": {
@@ -8330,9 +8334,9 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "milehighsticking.com": {
@@ -8352,9 +8356,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "milelion.com": {
@@ -8379,9 +8383,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "missbloom.gr": {
@@ -8405,9 +8409,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "modewoche.de": {
@@ -8437,9 +8441,9 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-15",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "mommypoppins.com": {
@@ -8456,7 +8460,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8480,9 +8484,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "moneycontrol.com": {
@@ -8502,9 +8506,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23286571436",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "monitor.co.ug": {
@@ -8516,7 +8520,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -8542,9 +8546,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766166",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "montevideo.com.uy": {
@@ -8570,9 +8574,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "moonwalker.top": {
@@ -8598,9 +8602,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "motorcitybengals.com": {
@@ -8620,9 +8624,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "mrfood.com": {
@@ -8644,9 +8648,9 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "mujerhoy.com": {
@@ -8670,9 +8674,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "musketfire.com": {
@@ -8692,9 +8696,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "mykhel.com": {
@@ -8724,9 +8728,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "mysports360.com": {
@@ -8749,9 +8753,9 @@
   "detail": "",
   "status": "validated",
   "matched": "4470827",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "mystrealm.cc": {
@@ -8778,9 +8782,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23173019831",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "mythforge.top": {
@@ -8807,9 +8811,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23173019831",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "myupnow.com": {
@@ -8834,9 +8838,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766165",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "mzamin.com": {
@@ -8859,9 +8863,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "nation.africa": {
@@ -8873,7 +8877,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -8899,9 +8903,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766166",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ndtv.com": {
@@ -8920,7 +8924,7 @@
   },
   "detail": "DIRECT with 766219, which is not in copper6.com/sellers.json",
   "status": "id_changed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8941,7 +8945,7 @@
   },
   "detail": "DIRECT with 766219, which is not in copper6.com/sellers.json",
   "status": "id_changed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8962,7 +8966,7 @@
   },
   "detail": "DIRECT with 766219, which is not in copper6.com/sellers.json",
   "status": "id_changed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -8991,9 +8995,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23173019831",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "netflixlife.com": {
@@ -9013,9 +9017,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "netflu.com.br": {
@@ -9036,7 +9040,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-14",
   "last_validated": null,
   "added": "2026-12-06"
@@ -9066,9 +9070,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "newinfashion.com": {
@@ -9090,7 +9094,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -9116,9 +9120,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766104",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "news8000.com": {
@@ -9143,9 +9147,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766165",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "newsru.co.il": {
@@ -9164,7 +9168,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -9186,9 +9190,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "nflspinzone.com": {
@@ -9208,9 +9212,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ninernoise.com": {
@@ -9230,9 +9234,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "nolanwritin.com": {
@@ -9252,9 +9256,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ntnews.com": {
@@ -9275,9 +9279,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "nugglove.com": {
@@ -9297,9 +9301,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "octopusthrower.com": {
@@ -9319,9 +9323,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "oilonwhyte.com": {
@@ -9341,9 +9345,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ojogodobicho.com": {
@@ -9370,9 +9374,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23329328660",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "okmagazine.ro": {
@@ -9397,9 +9401,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "onechicagocenter.com": {
@@ -9419,9 +9423,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "onechicday.com": {
@@ -9444,9 +9448,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "oneindia.com": {
@@ -9479,9 +9483,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900232",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "onlymyhealth.com": {
@@ -9502,9 +9506,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "onmanorama.com": {
@@ -9528,9 +9532,9 @@
   "detail": "",
   "status": "validated",
   "matched": "800902",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "onwardstate.com": {
@@ -9550,9 +9554,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "op.gg": {
@@ -9579,9 +9583,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "orbitring.top": {
@@ -9607,9 +9611,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "orientaldaily.com.my": {
@@ -9633,9 +9637,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900233",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "orlandomagicdaily.com": {
@@ -9655,9 +9659,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "outlookindia.com": {
@@ -9683,9 +9687,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23286571436",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "paininthearsenal.com": {
@@ -9705,9 +9709,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "paparazzi.com.ar": {
@@ -9731,9 +9735,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "payocare.com": {
@@ -9765,9 +9769,9 @@
   "detail": "",
   "status": "validated",
   "matched": "800906",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "pazienti.it": {
@@ -9788,9 +9792,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23092953156",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "pensador.com": {
@@ -9812,9 +9816,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "penslabyrinth.com": {
@@ -9834,9 +9838,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "pep.ph": {
@@ -9858,9 +9862,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900251",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "perfil.com": {
@@ -9882,9 +9886,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "phantasytour.com": {
@@ -9904,9 +9908,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "philenews.com": {
@@ -9927,9 +9931,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "philstar.com": {
@@ -9953,9 +9957,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "phinphanatic.com": {
@@ -9975,9 +9979,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "pippenainteasy.com": {
@@ -9997,9 +10001,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "pistonpowered.com": {
@@ -10019,9 +10023,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "pixelpoint.tv": {
@@ -10044,9 +10048,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766179",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "pixiv.net": {
@@ -10066,9 +10070,9 @@
   "detail": "DIRECT with 761479 (INTERMEDIARY · browsi.com) instead of 764191",
   "status": "validated_other",
   "matched": "761479",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "pjnewsletter.com": {
@@ -10089,9 +10093,9 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "planetadeporte.com": {
@@ -10113,9 +10117,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22844144527",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "playhearts-online.com": {
@@ -10134,7 +10138,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10155,7 +10159,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10180,9 +10184,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "pptvhd36.com": {
@@ -10204,9 +10208,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "prajavani.net": {
@@ -10230,9 +10234,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "predlines.com": {
@@ -10252,9 +10256,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "predominantlyorange.com": {
@@ -10274,9 +10278,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "preview.ph": {
@@ -10296,9 +10300,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 900251",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "propernews.co": {
@@ -10329,9 +10333,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "prosport.ro": {
@@ -10352,7 +10356,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10374,9 +10378,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "pucksandpitchforks.com": {
@@ -10396,9 +10400,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "pulseplayz.top": {
@@ -10425,9 +10429,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23173019831",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "punjabijagran.com": {
@@ -10448,9 +10452,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "purepixel.top": {
@@ -10476,9 +10480,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "racingsportscars.com": {
@@ -10501,9 +10505,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23111011252",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "radiantgloom.top": {
@@ -10529,9 +10533,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23173019831",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "raisingzona.com": {
@@ -10551,9 +10555,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ramblinfan.com": {
@@ -10573,9 +10577,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "rappler.com": {
@@ -10592,7 +10596,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10614,9 +10618,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "recettesjecuisine.com": {
@@ -10637,9 +10641,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "recipepanda.tv": {
@@ -10662,9 +10666,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766179",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "redbirdrants.com": {
@@ -10684,9 +10688,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "redcafe.net": {
@@ -10698,7 +10702,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-14",
   "last_validated": "2026-12-13",
   "added": "2026-12-06",
@@ -10721,9 +10725,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "review33.com": {
@@ -10743,9 +10747,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900237",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "reviewingthebrew.com": {
@@ -10765,9 +10769,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "revistaforum.com.br": {
@@ -10788,9 +10792,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ride-hi.com": {
@@ -10812,9 +10816,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764182",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "riggosrag.com": {
@@ -10834,9 +10838,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ripcityproject.com": {
@@ -10856,9 +10860,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "risingapple.com": {
@@ -10878,9 +10882,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "rivalskins.com": {
@@ -10897,7 +10901,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10920,9 +10924,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "rpp.pe": {
@@ -10944,7 +10948,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -10966,9 +10970,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "rumbunter.com": {
@@ -10988,9 +10992,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "sabah.com.tr": {
@@ -11015,9 +11019,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "sabrenoise.com": {
@@ -11037,9 +11041,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "sandesh.com": {
@@ -11062,9 +11066,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "sanook.com": {
@@ -11076,7 +11080,7 @@
   "seller": null,
   "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06",
@@ -11099,9 +11103,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "savewith.coupons": {
@@ -11121,9 +11125,9 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "scarletandgame.com": {
@@ -11143,9 +11147,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "scotsman.com": {
@@ -11167,9 +11171,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23034179430",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "semana.com": {
@@ -11191,9 +11195,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "shape.gr": {
@@ -11217,9 +11221,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "showsnob.com": {
@@ -11239,9 +11243,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "si.com": {
@@ -11261,9 +11265,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "sidelionreport.com": {
@@ -11283,9 +11287,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "sinarharian.com.my": {
@@ -11311,9 +11315,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900224",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "singtao.ca": {
@@ -11334,9 +11338,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "skai.gr": {
@@ -11358,9 +11362,9 @@
   "detail": "DIRECT with 23096300634 (BOTH · vidverto.com) instead of 23102881096",
   "status": "validated_other",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "skynewsarabia.com": {
@@ -11387,9 +11391,9 @@
   "detail": "",
   "status": "validated",
   "matched": "107555741",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "slapthesign.com": {
@@ -11409,9 +11413,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "slobodnadalmacija.hr": {
@@ -11433,9 +11437,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "smartparenting.com.ph": {
@@ -11457,9 +11461,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900251",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "soaringdownsouth.com": {
@@ -11479,9 +11483,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "soccersuck.com": {
@@ -11498,7 +11502,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -11520,9 +11524,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "solarnova.top": {
@@ -11548,9 +11552,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23173019831",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "solitairen.com": {
@@ -11572,9 +11576,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766177",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "solitairex.io": {
@@ -11594,7 +11598,7 @@
   },
   "detail": "DIRECT with 306, which is not in copper6.com/sellers.json",
   "status": "id_changed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -11616,9 +11620,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "spartanavenue.com": {
@@ -11638,9 +11642,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "spin.ph": {
@@ -11662,9 +11666,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900251",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "sport-fm.gr": {
@@ -11687,9 +11691,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23102881096",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "sportspib.com": {
@@ -11717,9 +11721,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "sportsworld.today": {
@@ -11741,9 +11745,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22844144527",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "spot.ph": {
@@ -11765,9 +11769,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900251",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "statecollege.com": {
@@ -11787,9 +11791,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "stheadline.com": {
@@ -11810,9 +11814,9 @@
   "detail": "DIRECT with 748337 (INTERMEDIARY · selectmedia.asia) instead of 900224",
   "status": "validated_other",
   "matched": "748337",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "stillcurtain.com": {
@@ -11832,9 +11836,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "stormflare.top": {
@@ -11857,7 +11861,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -11879,9 +11883,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "stormlance.top": {
@@ -11907,9 +11911,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "stormthepaint.com": {
@@ -11929,9 +11933,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "stripehype.com": {
@@ -11951,9 +11955,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "sudokus.io": {
@@ -11977,9 +11981,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766177",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "sundayguardianlive.com": {
@@ -12002,9 +12006,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23111021923",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "sundaykiss.com": {
@@ -12024,9 +12028,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900219",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "survivingtribal.com": {
@@ -12046,9 +12050,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "swxlocalsports.com": {
@@ -12071,9 +12075,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766166",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "talishar.net": {
@@ -12093,7 +12097,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -12120,9 +12124,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23030484813",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "tapatalk.com": {
@@ -12143,9 +12147,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764123",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "tayyar.org": {
@@ -12166,9 +12170,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "tbsnews.net": {
@@ -12191,9 +12195,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "techqub.com": {
@@ -12220,9 +12224,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23173019831",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "thaich.net": {
@@ -12244,9 +12248,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764157",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "thairath.co.th": {
@@ -12258,7 +12262,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-12-06",
   "added": "2026-12-06",
@@ -12281,9 +12285,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "the-star.co.ke": {
@@ -12307,9 +12311,9 @@
   "detail": "DIRECT with 764103 (INTERMEDIARY · valuad.io) instead of 23173019831",
   "status": "validated_other",
   "matched": "764103",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-10",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "theeastafrican.co.ke": {
@@ -12321,7 +12325,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -12346,9 +12350,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23173019831",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "thehindubusinessline.com": {
@@ -12370,9 +12374,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23286571436",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "thejetpress.com": {
@@ -12392,9 +12396,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "thejnotes.com": {
@@ -12414,9 +12418,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "thelandryhat.com": {
@@ -12436,9 +12440,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "thelibertydaily.com": {
@@ -12459,9 +12463,9 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "themarker.com": {
@@ -12484,9 +12488,9 @@
   "detail": "DIRECT with 764103 (INTERMEDIARY · valuad.io) instead of 23111011252",
   "status": "validated_other",
   "matched": "764103",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "thepewterplank.com": {
@@ -12506,9 +12510,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "theprideoflondon.com": {
@@ -12528,9 +12532,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "therealchamps.com": {
@@ -12550,9 +12554,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "thesixersense.com": {
@@ -12572,9 +12576,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "thesmokingcuban.com": {
@@ -12594,9 +12598,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "thetoc.gr": {
@@ -12621,9 +12625,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "thevikingage.com": {
@@ -12643,9 +12647,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "throughthephog.com": {
@@ -12665,9 +12669,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "thunderousintentions.com": {
@@ -12687,9 +12691,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "tiempo.com": {
@@ -12715,9 +12719,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "timesofindia.com": {
@@ -12740,9 +12744,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900244",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "tippsundtricks.co": {
@@ -12766,9 +12770,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764130",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "tips-and-tricks.co": {
@@ -12792,9 +12796,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764130",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "tipsenweetjes.nl": {
@@ -12818,9 +12822,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764130",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "titansized.com": {
@@ -12840,9 +12844,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "todamateria.com.br": {
@@ -12864,9 +12868,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "tomato.gg": {
@@ -12885,7 +12889,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -12911,9 +12915,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "torotimes.com": {
@@ -12933,9 +12937,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "travelseeker.de": {
@@ -12963,9 +12967,9 @@
   "detail": "",
   "status": "validated",
   "matched": "21837347098",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "tribuna.com": {
@@ -12992,9 +12996,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23329328660",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "tribunnews.com": {
@@ -13017,9 +13021,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "trilltrill.jp": {
@@ -13038,7 +13042,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -13061,9 +13065,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22762650033",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "trome.com": {
@@ -13084,7 +13088,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -13110,9 +13114,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764130",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "tuoitre.vn": {
@@ -13140,9 +13144,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "turkrutv.net": {
@@ -13159,7 +13163,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -13185,9 +13189,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22844144527",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "tvn.cl": {
@@ -13215,9 +13219,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "twilightquest.top": {
@@ -13243,9 +13247,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "tycsports.com": {
@@ -13267,9 +13271,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "udn.com": {
@@ -13293,9 +13297,9 @@
   "detail": "",
   "status": "validated",
   "matched": "800574",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "undeadwalking.com": {
@@ -13315,9 +13319,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "unionandblue.com": {
@@ -13337,9 +13341,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "unotv.com": {
@@ -13362,9 +13366,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22844144527",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "utaten.com": {
@@ -13388,9 +13392,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764123",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "valleyofthesuns.com": {
@@ -13410,9 +13414,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "victorybellrings.com": {
@@ -13432,9 +13436,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "viduppu.com": {
@@ -13456,9 +13460,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "vikatan.com": {
@@ -13483,9 +13487,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900254",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "visionlab.top": {
@@ -13511,9 +13515,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "vivitusuerte.com": {
@@ -13540,9 +13544,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "vnexpress.net": {
@@ -13572,9 +13576,9 @@
   "detail": "DIRECT with 23096300634 (BOTH · vidverto.com) instead of 900246",
   "status": "validated_other",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "walla.co.il": {
@@ -13597,9 +13601,9 @@
   "detail": "",
   "status": "validated",
   "matched": "800907",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "waow.com": {
@@ -13624,9 +13628,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wco.tv": {
@@ -13648,9 +13652,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wcoflix.tv": {
@@ -13672,9 +13676,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "weekendhk.com": {
@@ -13694,9 +13698,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900219",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wellgames.com": {
@@ -13716,9 +13720,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900200",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wfmz.com": {
@@ -13743,9 +13747,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766164",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "whatfinger.com": {
@@ -13776,9 +13780,9 @@
   "detail": "",
   "status": "validated",
   "matched": "decide2025",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wheatandweights.com": {
@@ -13799,7 +13803,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -13821,9 +13825,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wildserpent.top": {
@@ -13849,9 +13853,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 22785811991",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "windranger.top": {
@@ -13878,9 +13882,9 @@
   "detail": "DIRECT with 766168 (INTERMEDIARY · vdo.ai) instead of 23173019831",
   "status": "validated_other",
   "matched": "766168",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-13",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "winteriscoming.net": {
@@ -13900,9 +13904,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wionews.com": {
@@ -13927,9 +13931,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wishtv.com": {
@@ -13952,9 +13956,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22477608323",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wizofawes.com": {
@@ -13974,9 +13978,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wkow.com": {
@@ -14001,9 +14005,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "womantoc.gr": {
@@ -14027,9 +14031,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wqow.com": {
@@ -14054,9 +14058,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wreckemred.com": {
@@ -14076,9 +14080,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "writingillini.com": {
@@ -14098,9 +14102,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wrtv.com": {
@@ -14123,9 +14127,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22477608323",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wtr-lab.com": {
@@ -14156,9 +14160,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23173019831",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "wtva.com": {
@@ -14175,7 +14179,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -14202,9 +14206,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766167",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "y99.in": {
@@ -14236,9 +14240,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22785811991",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "yanksgoyard.com": {
@@ -14258,9 +14262,9 @@
   "detail": "",
   "status": "validated",
   "matched": "766229",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ynet.co.il": {
@@ -14280,7 +14284,7 @@
   },
   "detail": "only RESELLER copper6.com lines, none with our ID",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
@@ -14304,9 +14308,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23034179430",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "yorozoonews.jp": {
@@ -14328,9 +14332,9 @@
   "detail": "",
   "status": "validated",
   "matched": "764146",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "yummy.ph": {
@@ -14342,7 +14346,7 @@
   "seller": null,
   "detail": "HTTP 403",
   "status": "unreachable",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": "2026-11-23",
   "added": "2026-12-06",
@@ -14369,9 +14373,9 @@
   "detail": "",
   "status": "validated",
   "matched": "900228",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "zarpanews.gr": {
@@ -14396,9 +14400,9 @@
   "detail": "",
   "status": "validated",
   "matched": "22691085319",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "zeebiz.com": {
@@ -14423,9 +14427,9 @@
   "detail": "",
   "status": "validated",
   "matched": "23096300634",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
-  "last_validated": "2026-12-18",
+  "last_validated": "2026-12-19",
   "added": "2026-12-06"
  },
  "ziare.com": {
@@ -14442,7 +14446,7 @@
   },
   "detail": "",
   "status": "line_removed",
-  "checked": "2026-12-19T05:13+00:00",
+  "checked": "2026-12-20T05:00+00:00",
   "since": "2026-12-06",
   "last_validated": null,
   "added": "2026-12-06"
