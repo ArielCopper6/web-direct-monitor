@@ -80,3 +80,4 @@
 {"date": "2026-12-18", "domain": "etnet.com.hk", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
 {"date": "2026-12-19", "domain": "bzi.ro", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 429", "found": []}
 {"date": "2026-12-19", "domain": "etnet.com.hk", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["766102, RESELLER", "748337, DIRECT", "900226, DIRECT", "23033711203, RESELLER", "764097, RESELLER", "900226, ?DIRECT", "764120, RESELLER", "766118, RESELLER"]}
+{"date": "2026-12-20", "domain": "bzi.ro", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["764097, RESELLER", "764117, RESELLER", "23096300634, DIRECT", "23033711203, RESELLER"]}
