@@ -81,3 +81,24 @@
 {"date": "2026-12-19", "domain": "bzi.ro", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 429", "found": []}
 {"date": "2026-12-19", "domain": "etnet.com.hk", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["766102, RESELLER", "748337, DIRECT", "900226, DIRECT", "23033711203, RESELLER", "764097, RESELLER", "900226, ?DIRECT", "764120, RESELLER", "766118, RESELLER"]}
 {"date": "2026-12-20", "domain": "bzi.ro", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["764097, RESELLER", "764117, RESELLER", "23096300634, DIRECT", "23033711203, RESELLER"]}
+{"date": "2026-12-22", "domain": "cliqueduplateau.com", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
+{"date": "2026-12-22", "domain": "francoischarron.com", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
+{"date": "2026-12-22", "domain": "thairath.co.th", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["22890968388, DIRECT", "23173019831, DIRECT", "800574, DIRECT", "900262, DIRECT", "23096300634, DIRECT", "800501, RESELLER", "23033711203, RESELLER", "766174, RESELLER", "766102, RESELLER"]}
+{"date": "2026-12-22", "domain": "wionews.com", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
+{"date": "2026-12-22", "domain": "india.com", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
+{"date": "2026-12-22", "domain": "chatib.us", "from": "line_removed", "to": "unreachable", "was_validated": false, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
+{"date": "2026-12-22", "domain": "playspades-online.com", "from": "line_removed", "to": "unreachable", "was_validated": false, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
+{"date": "2026-12-22", "domain": "playhearts-online.com", "from": "line_removed", "to": "unreachable", "was_validated": false, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
+{"date": "2026-12-22", "domain": "bitbrucke.net", "from": "line_removed", "to": "unreachable", "was_validated": false, "detail": "HTTP 403", "found": []}
+{"date": "2026-12-22", "domain": "classicreload.com", "from": "line_removed", "to": "unreachable", "was_validated": false, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
+{"date": "2026-12-22", "domain": "alt-codes.net", "from": "validated_other", "to": "unreachable", "was_validated": true, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
+{"date": "2026-12-22", "domain": "netseomarketing.com", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
+{"date": "2026-12-22", "domain": "informabank.com", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
+{"date": "2026-12-22", "domain": "dnaindia.com", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
+{"date": "2026-12-22", "domain": "zeebiz.com", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
+{"date": "2026-12-22", "domain": "chatblink.com", "from": "line_removed", "to": "unreachable", "was_validated": false, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
+{"date": "2026-12-22", "domain": "classicsolitairegames.com", "from": "id_changed", "to": "unreachable", "was_validated": false, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
+{"date": "2026-12-22", "domain": "humanornot.so", "from": "line_removed", "to": "unreachable", "was_validated": false, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
+{"date": "2026-12-22", "domain": "blabber.buzz", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
+{"date": "2026-12-22", "domain": "answeredfaith.com", "from": "validated_other", "to": "unreachable", "was_validated": true, "detail": "the site sent back a web page (probably a bot check) instead of its ads.txt", "found": []}
+{"date": "2026-12-22", "domain": "bangkokpost.com", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 451", "found": []}
