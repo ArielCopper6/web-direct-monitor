@@ -126,3 +126,5 @@
 {"date": "2026-12-23", "domain": "etnet.com.hk", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
 {"date": "2026-12-23", "domain": "bangkokpost.com", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["800501, RESELLER", "900224, DIRECT", "764120, RESELLER"]}
 {"date": "2026-12-23", "domain": "zeebiz.com", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["764117, RESELLER", "23096300634, DIRECT", "23033711203, RESELLER", "766168, DIRECT", "764227, RESELLER", "764120, RESELLER"]}
+{"date": "2026-12-24", "domain": "the-star.co.ke", "from": "validated_other", "to": "unreachable", "was_validated": true, "detail": "HTTP 521", "found": []}
+{"date": "2026-12-24", "domain": "bzi.ro", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 429", "found": []}
