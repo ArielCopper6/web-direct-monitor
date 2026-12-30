@@ -176,3 +176,4 @@
 {"date": "2026-12-28", "domain": "thetoc.gr", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["900228, DIRECT", "766102, RESELLER", "764097, RESELLER", "766197, RESELLER"]}
 {"date": "2026-12-28", "domain": "womantoc.gr", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["900228, DIRECT", "766102, RESELLER", "764097, RESELLER", "23096300634, DIRECT", "766125, RESELLER"]}
 {"date": "2026-12-28", "domain": "etnet.com.hk", "from": "validated", "to": "unreachable", "was_validated": true, "detail": "HTTP 403", "found": []}
+{"date": "2026-12-29", "domain": "bzi.ro", "from": "unreachable", "to": "validated", "was_validated": true, "detail": "", "found": ["764097, RESELLER", "764117, RESELLER", "23096300634, DIRECT", "23033711203, RESELLER"]}
