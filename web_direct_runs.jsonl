@@ -26,3 +26,4 @@
 {"date": "2026-12-27", "time": "2026-12-28T06:34+00:00", "checked": 598, "validated": 455, "validated_other": 50, "not_in_sellers": 0, "id_changed": 4, "not_direct": 0, "line_removed": 50, "no_ads_txt": 1, "unreachable": 38}
 {"date": "2026-12-28", "time": "2026-12-29T07:07+00:00", "checked": 598, "validated": 461, "validated_other": 51, "not_in_sellers": 0, "id_changed": 5, "not_direct": 0, "line_removed": 57, "no_ads_txt": 1, "unreachable": 23}
 {"date": "2026-12-29", "time": "2026-12-30T06:27+00:00", "checked": 598, "validated": 462, "validated_other": 51, "not_in_sellers": 0, "id_changed": 5, "not_direct": 0, "line_removed": 57, "no_ads_txt": 1, "unreachable": 22}
+{"date": "2026-12-30", "time": "2026-12-31T06:22+00:00", "checked": 598, "validated": 458, "validated_other": 50, "not_in_sellers": 0, "id_changed": 4, "not_direct": 0, "line_removed": 50, "no_ads_txt": 1, "unreachable": 35}
